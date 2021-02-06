@@ -1,10 +1,12 @@
 Homework of Project-Tech week 1. 
 
-1. Inloggen
+Jobstory 1. Log-in & Registration 
+ 
+Jobstory 2. Push-notifications
 
-2. Push-notifications
+Jobstory 3. Liking or saving
 
-3. Swipen | left - right
+Jobstory 4. Messaging 
 
-4. 
+Jobstory 5. Filtering 
 
