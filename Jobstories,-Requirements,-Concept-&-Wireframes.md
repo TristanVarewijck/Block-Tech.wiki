@@ -39,12 +39,22 @@ De jobstory's die ik heb gekozen en waar ik nog tussen twijfel. Ik zal voor iede
 - Updates 
 - Reminder (bijv. 24 uur inactief)  
 
-## Concept - a broad idea
-## Wireframes  
+## Concept - 'ActiveTogether'
+Mijn concept is een app waarmee je nieuwe mensen uit de buurt kan ontmoeten door samen een activiteit te doen. De activiteiten zijn gratis en kan je doen op ieder moment denk aan: fietsen, wandelen, hardlopen etc. Het is de bedoeling dat gebruikers kunnen instellen waar ze wonen, welke activiteit ze prefereren die in de app staan en hoelang ze dit willen doen. Gebruikers kunnen op deze punten filteren om zo een geschikte match te zoeken. Gebruikers kunnen invullen wat hun hobbies zijn, hun interesses en bijvoorbeeld; favoriete muziek zodat er een grotere kans is op een klik. Wanneer een gebruiker een match heeft gevonden (doormiddel van swipen net als Tinder) dan kan hij / zij een berichtje sturen naar de match om wat meer vragen te stellen of een afspraak in te plannen. Als je, je niet in de app bevindt dat kan de gebruiker push-meldingen ontvangen wanneer hij / zij een match heeft of bijvoorbeeld een bericht krijgt zo blijf je altijd op de hoogte. 
+
+## Wireframes 
+ 
 
 Bronnenlijst: 
 1. Klement, A. (2018, 3 juli). Replacing The User Story With The Job Story - Jobs to be Done. Medium. https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
 2. Requirements List. https://www.cmdmethods.nl/cards/stepping-stones/requirement-list
+
+
+
+
+ 
+
+
 
 
 
