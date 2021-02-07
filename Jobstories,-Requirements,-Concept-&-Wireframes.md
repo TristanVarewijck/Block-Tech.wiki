@@ -50,6 +50,11 @@ Mijn concept is een app waarmee je nieuwe mensen uit de buurt kan ontmoeten door
 ![](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/In-de-app.png)
 
 **2. Push-notifications**
+
+## Conclusie 
+
+Zelf neig ik het meest naar het maken van een feature voor de push-notifications. 
+Ik wacht nog even af voordat ik mijn definitieve keuze maak.
  
 
 Bronnenlijst: 
