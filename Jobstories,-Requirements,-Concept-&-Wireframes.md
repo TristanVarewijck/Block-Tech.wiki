@@ -47,6 +47,7 @@ Mijn concept is een app waarmee je nieuwe mensen uit de buurt kan ontmoeten door
 ![](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/Ideal%20State.png) **1. Login** 
 <br>
 ![](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/Uit-de-app.png)
+
 **2. Push-notifications**
  
 
