@@ -6,18 +6,44 @@
 [ When_____ I want to_____ So i can_____ ] <br>
 Context: User point of view. 
 
-### Jobstory 1. Log-in & Registration
-**Wanneer** de app mij in interesse heeft dan download ik de app en, **Wil ik** een account maken, **zodat ik** de app persoonlijk kan gebruiken. 
+### 1. Log-in & Registration
+**Wanneer** ik een account heb gemaakt op de app **wil ik** regelmatig kunnen inloggen, **zodat ik** de app kan gaan gebruiken via mijn account. 
   
-### Jobstory 2. Push-notifications
-**Wanneer** ik een match heb gevonden, **wil ik** meldingen ontvangen, **zodat ik** blijvend contact kan maken met mijn matches. 
+### 2. Push-notifications
+**Wanneer** ik een match heb gevonden **wil ik** meldingen ontvangen, **zodat ik** blijvend contact kan maken met mijn match. 
 
-### Jobstory 3. Liking or saving
-**wanneer** ik een match aan het zoeken ben, **Wil ik** die gene graag liken/opslaan **zodat ik** later met diegene in contact kan komen. 
+### 3. Liking or saving
+**wanneer** ik een match aan het zoeken ben **wil ik** de mensen die ik 'leuk' liken/opslaan **zodat ik** later met diegene in contact kan komen wanneer de match natuurlijk wederzijds is. 
 
-### Jobstory 4. Messaging 
-**Wanneer** ik een match gevonden heb en het klikt tussen ons twee, **wil ik** graag en berictje sturen **zodat ik** in contact kan komen met mijn match. 
+### 4. Messaging 
+**Wanneer** ik een match gevonden heb en het klikt tussen ons twee **wil ik** graag een berichtje sturen **zodat ik** in contact kan komen met mijn match. 
 
-### Jobstory 5. Filtering 
-**Wanneer** van plan ben om te gaan zoeke naar een match, **wil ik** instellen dan hij of zij maximaal 30km van me af woont, **zodat ik** opzoek kan gaan naar matches die niet te ver weg wonen.
+### 5. Filtering 
+**Wanneer** ik van plan ben om te gaan zoeken naar een match **wil ik** instellen dan hij/zij max. 30km van me af woont, **zodat ik** opzoek kan gaan naar matches die niet te ver weg wonen.
+
+
+## Requirements List. 
+
+De jobstory's die ik heb gekozen en waar ik nog tussen twijfel. Ik zal voor iedere Jobstory een _requirements list_ opstellen: <br> 
+**1. Log-in & Registration**
+- Inloggen / uitloggen 
+- Wachtwoord vergeten 
+- Wachtwoord onthouden of opslaan
+- Wachtwoord wijzigen 
+- Login met Facebook / Google account
+
+**2. Push-notifications**
+- Aan / uit 
+- In en uit de app bij een match
+- In en uit de app bij een bericht
+- Updates 
+- Reminder (bijv. 24 uur inactief)  
+
+
+
+Bronnenlijst: 
+1. Klement, A. (2018, 3 juli). Replacing The User Story With The Job Story - Jobs to be Done. Medium. https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
+2. Requirements List. https://www.cmdmethods.nl/cards/stepping-stones/requirement-list
+
+
 
