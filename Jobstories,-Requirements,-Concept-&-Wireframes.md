@@ -39,7 +39,8 @@ De jobstory's die ik heb gekozen en waar ik nog tussen twijfel. Ik zal voor iede
 - Updates 
 - Reminder (bijv. 24 uur inactief)  
 
-
+## Concept - a broad idea
+## Wireframes  
 
 Bronnenlijst: 
 1. Klement, A. (2018, 3 juli). Replacing The User Story With The Job Story - Jobs to be Done. Medium. https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
