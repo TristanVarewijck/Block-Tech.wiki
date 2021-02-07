@@ -44,9 +44,10 @@ Mijn concept is een app waarmee je nieuwe mensen uit de buurt kan ontmoeten door
 
 ## Wireframes
 ![](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/Empty%20State.png)
-![](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/Ideal%20State.png) **1. Login** 
+![](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/Ideal%20State.png)<br> **1. Login** 
 <br>
 ![](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/Uit-de-app.png)
+![](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/In-de-app.png)
 
 **2. Push-notifications**
  
