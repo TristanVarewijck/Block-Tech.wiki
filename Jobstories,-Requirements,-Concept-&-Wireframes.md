@@ -37,10 +37,18 @@ De jobstory's die ik heb gekozen en waar ik nog tussen twijfel. Ik zal voor iede
 - In en uit de app bij een match
 - In en uit de app bij een bericht
 - Updates 
-- Reminder (bijv. 24 uur inactief)  
+- Reminder (bijv. 24 uur inactief) 
+
+## 3. Filtering 
+- afstand 
+- activiteit 
+- tijdsduur 
+- aantal mensen 
+- datum 
+
 
 ## Concept - 'ActiveTogether'
-Mijn concept is een app waarmee je nieuwe mensen uit de buurt kan ontmoeten door samen een activiteit te doen. De activiteiten zijn gratis en kan je doen op ieder moment denk aan: fietsen, wandelen, hardlopen etc. Het is de bedoeling dat gebruikers kunnen instellen waar ze wonen, welke activiteit ze prefereren die in de app staan en hoelang ze dit willen doen. Gebruikers kunnen op deze punten filteren om zo een geschikte match te zoeken. Gebruikers kunnen invullen wat hun hobbies zijn, hun interesses en bijvoorbeeld; favoriete muziek zodat er een grotere kans is op een klik. Wanneer een gebruiker een match heeft gevonden (doormiddel van swipen net als Tinder) dan kan hij / zij een berichtje sturen naar de match om wat meer vragen te stellen of een afspraak in te plannen. Als je, je niet in de app bevindt dat kan de gebruiker push-meldingen ontvangen wanneer hij / zij een match heeft of bijvoorbeeld een bericht krijgt zo blijf je altijd op de hoogte. 
+Mijn concept is een app waarmee je nieuwe mensen uit de buurt kan ontmoeten door samen een activiteit te doen. De activiteiten zijn gratis en kan je doen op ieder moment denk aan: fietsen, wandelen, hardlopen etc. Het is de bedoeling dat gebruikers kunnen instellen waar ze wonen, welke activiteit ze prefereren die in de app staan en hoelang ze dit willen doen. Gebruikers kunnen op deze punten filteren om zo een geschikte match te zoeken. Wanneer een gebruiker een groep heeft gevonden dan kan hij / zij een berichtje zich inschrijven of een bericht sturen naar de groep-maker om wat meer vragen te stellen. Als je, je niet in de app bevindt dat kan de gebruiker push-meldingen ontvangen wanneer hij <br> / Op de app kan je een groep maken of een groep zoeken om mee te doen met deze activiteiten. De groepen worden voorgesteld op basis van filters / 
 
 ## Wireframes
 ![](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/Empty%20State.png)
@@ -53,8 +61,7 @@ Mijn concept is een app waarmee je nieuwe mensen uit de buurt kan ontmoeten door
 
 ## Conclusie 
 
-Zelf neig ik het meest naar het maken van een feature voor de push-notifications. 
-Ik wacht nog even af voordat ik mijn definitieve keuze maak.
+Voor dit project ga ik de **filter-feature** maken. 
  
 
 Bronnenlijst: 
