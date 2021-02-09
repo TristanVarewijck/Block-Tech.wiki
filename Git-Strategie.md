@@ -52,6 +52,14 @@ git-commands die vaak een enkele keer nodig zijn:
 Issues & Pull Requests ga ik zeker gebruiken, maar ik denk dat ik dit het liefst doe via GitHub in plaats van Git via de terminal. 
 Ik vind dit overzichtelijker en visueel beter om te beheren. 
 
+
+## Ask yourself upon completion:
+
+How does the app instance work? What makes it possible you can do things like app.get or app.listen?
+What are the req and res parameters?
+The server you just wrote. Where does it live?
+
+
 ## Resources 
 
 - [Git Tips](https://github.com/git-tips/tips)
