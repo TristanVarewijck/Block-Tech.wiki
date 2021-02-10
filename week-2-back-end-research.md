@@ -55,3 +55,9 @@ Hier staat eigenlijk een lijst met resultaten met hoeveel li items er ook in zou
 In de les zal ik nog de mening vragen van de docent of dit wel echt de meest correcte keuze is. 
 
 ## Resources
+
+- [What is a template engines? (Jade & EJS)](https://www.youtube.com/watch?v=mDvTWYc4b7g)
+- [Handlebars.js](https://www.npmjs.com/package/handlebars)
+- [What are the pros and cons of both Jade and EJS for Node.js templating?](https://stackoverflow.com/questions/16513168/what-are-the-pros-and-cons-of-both-jade-and-ejs-for-node-js-templating)
+- [NodeJS For Beginners: Getting Started With EJS Templates With Express](https://www.youtube.com/watch?v=VM-2xSaDxJc&t=86s)
+- [Jade Template Engine](https://www.tutorialsteacher.com/nodejs/jade-template-engine)
