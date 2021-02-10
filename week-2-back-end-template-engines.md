@@ -42,15 +42,9 @@ De twijfel was na het onderzoek nog tussen **Pug** of **EJS**.
 
 Voor dit project neig ik te kiezen voor: EJS
 
-De grootste reden hiervoor is omdat, ik een filter feature gaat maken waar het voor kan komen dat ik lange lists moet maken met opties om uit de kiezen nu heb ik een beetje onderzoek gedaan en gezien dat je lists heel klein kan coderen via EJS hier een voorbeeld: 
+De grootste reden hiervoor is omdat, ik een filter feature gaat maken waar het voor kan komen dat ik lange lists moet maken met opties om uit de kiezen nu heb ik een beetje onderzoek gedaan en gezien dat je lists heel klein kan coderen via EJS.
 
- ul <br>
-    <% results.forEach(function(result){ %> <br>
-        li><%= result %></li <br>
-    <%  }); %>
-/ul 
-
-Hier staat eigenlijk een lijst met resultaten met hoeveel li items er ook in zouden zitten. 
+De rede dat ik twijfel is omdat je met pug weer hele herkenbare code heb en het er naar mijn mening niet heel moeilijk uitziet.  
 
 In de les zal ik nog de mening vragen van de docent of dit wel echt de meest correcte keuze is. 
 
