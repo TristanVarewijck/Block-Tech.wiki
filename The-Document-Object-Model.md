@@ -1,5 +1,3 @@
-## Summerize 
-
 
 ### Data structures
 We call a data structure a 'tree' when it has a branching structure. In the case of the DOM, document.documentElement serves as the root.
