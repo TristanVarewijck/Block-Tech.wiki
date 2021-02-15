@@ -8,7 +8,7 @@
 - [Template engines](https://github.com/TristanVarewijck/Block-Tech/wiki/week-2-back-end-template-engines)
 - [Git strategy](https://github.com/TristanVarewijck/Block-Tech/wiki/Git-Strategie---back-end-week-2)
 
-## 'Understanding' Research
+## Understanding Research
 - [Progressive Enhancement](https://github.com/TristanVarewijck/Block-Tech/wiki/Front-end-week-1:-Progressive-Enhancement-findings)
 
 ## Concept
