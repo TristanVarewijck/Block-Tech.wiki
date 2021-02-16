@@ -4,7 +4,7 @@
 - [The Document Object Model](https://github.com/TristanVarewijck/Block-Tech/wiki/The-Document-Object-Model)
 - [JavaScript and the Browser](https://github.com/TristanVarewijck/Block-Tech/wiki/JavaScript-and-the-Browser)
 - [Handling Events](https://github.com/TristanVarewijck/Block-Tech/wiki/Handling-Events)
-- [HTTP and Forms](https://eloquentjavascript.net/18_http.html)
+- [HTTP and Forms](https://github.com/TristanVarewijck/Block-Tech/wiki/HTTP-and-Forms)
 
 ## Tools
 - [Template engines](https://github.com/TristanVarewijck/Block-Tech/wiki/week-2-back-end-template-engines)
