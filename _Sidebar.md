@@ -17,4 +17,6 @@
 
 ## Concept
 - [Jobstories, Requirements, Concept & Wireframes](https://github.com/TristanVarewijck/Block-Tech/wiki/Jobstories,-Requirements,-Concept-&-Wireframes)
+
+## Front-end 
 - [Codeplan ](https://github.com/TristanVarewijck/Block-Tech/wiki/Codeplan)
