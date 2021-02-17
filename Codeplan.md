@@ -1,4 +1,4 @@
-## Codeplan
+# Project in brede lijn
 
 ## HTML 
 Ik ben begin natuurlijk met de HTML in mijn geval gebruik pug voor het schrijven ervan. Het wordt 1 pagina met een filter die over die pagina heen beweegt. 
