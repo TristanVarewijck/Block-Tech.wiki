@@ -5,6 +5,7 @@
 - [JavaScript and the Browser](https://github.com/TristanVarewijck/Block-Tech/wiki/JavaScript-and-the-Browser)
 - [Handling Events](https://github.com/TristanVarewijck/Block-Tech/wiki/Handling-Events)
 - [HTTP and Forms](https://github.com/TristanVarewijck/Block-Tech/wiki/HTTP-and-Forms)
+- [High-Order Functions](https://github.com/TristanVarewijck/Block-Tech/wiki/Higher-Order-Functions)
 
 ## Tools
 - [Template engines](https://github.com/TristanVarewijck/Block-Tech/wiki/week-2-back-end-template-engines)
