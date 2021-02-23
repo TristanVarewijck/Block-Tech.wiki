@@ -11,10 +11,10 @@
 - [Template engines](https://github.com/TristanVarewijck/Block-Tech/wiki/week-2-back-end-template-engines)
 - [Git strategy](https://github.com/TristanVarewijck/Block-Tech/wiki/Git-Strategie---back-end-week-2)
 - [The world of development tooling](https://github.com/TristanVarewijck/Block-Tech/wiki/The-world-of-development-tooling)
-- [Linters & Formatters](https://github.com/TristanVarewijck/Block-Tech/wiki/Linters-&-Formatters)
 
 ## Understanding Research
 - [Progressive Enhancement](https://github.com/TristanVarewijck/Block-Tech/wiki/Front-end-week-1:-Progressive-Enhancement-findings)
+- [Linters & Formatters](https://github.com/TristanVarewijck/Block-Tech/wiki/Linters-&-Formatters)
 
 ## Concept
 - [Jobstories, Requirements, Concept & Wireframes](https://github.com/TristanVarewijck/Block-Tech/wiki/Jobstories,-Requirements,-Concept-&-Wireframes)
