@@ -22,3 +22,5 @@
 ## Front-end 
 - [Codeplan ](https://github.com/TristanVarewijck/Block-Tech/wiki/Codeplan)
 - [Progress Session](https://github.com/TristanVarewijck/Block-Tech/wiki/Progress-session)
+- [Scope](https://github.com/TristanVarewijck/Block-Tech/wiki/Scope)
+- [Context](https://github.com/TristanVarewijck/Block-Tech/wiki/Context)
