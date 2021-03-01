@@ -12,5 +12,3 @@ Nu de HTML gerealiseerd is zal ik zorgen dat de app er goed uit komt te zien dit
 
 ## JS 
 - Filter 
-- Darkmode 
-- Animaties (keyframes) 
