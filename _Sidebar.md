@@ -20,7 +20,7 @@
 ## Concept :art:
 - [Jobstories, Requirements, Concept & Wireframes](https://github.com/TristanVarewijck/Block-Tech/wiki/Jobstories,-Requirements,-Concept-&-Wireframes)
 
-## Front-end :high_brightness: 
+## Front-end stuff :high_brightness: 
 - [Codeplan ](https://github.com/TristanVarewijck/Block-Tech/wiki/Codeplan)
 - [Progress Session](https://github.com/TristanVarewijck/Block-Tech/wiki/Progress-session)
 - [Scope](https://github.com/TristanVarewijck/Block-Tech/wiki/Scope)
