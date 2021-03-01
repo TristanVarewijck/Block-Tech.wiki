@@ -1,3 +1,4 @@
+[Homepage](https://github.com/TristanVarewijck/Block-Tech/wiki)
 
 ## Reading
 - [Objects and Arrays](https://github.com/TristanVarewijck/Block-Tech/wiki/Data-Structures:-Objects-and-Arrays)
