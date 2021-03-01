@@ -1,6 +1,6 @@
 [Homepage](https://github.com/TristanVarewijck/Block-Tech/wiki)
 
-## Documentation
+## Documentation :pencil:
 - [Objects and Arrays](https://github.com/TristanVarewijck/Block-Tech/wiki/Data-Structures:-Objects-and-Arrays)
 - [The Document Object Model](https://github.com/TristanVarewijck/Block-Tech/wiki/The-Document-Object-Model)
 - [JavaScript and the Browser](https://github.com/TristanVarewijck/Block-Tech/wiki/JavaScript-and-the-Browser)
@@ -8,19 +8,19 @@
 - [HTTP and Forms](https://github.com/TristanVarewijck/Block-Tech/wiki/HTTP-and-Forms)
 - [High-Order Functions](https://github.com/TristanVarewijck/Block-Tech/wiki/Higher-Order-Functions)
 
-## Tools
+## Tools :hammer:
 - [Template engines](https://github.com/TristanVarewijck/Block-Tech/wiki/week-2-back-end-template-engines)
 - [Git strategy](https://github.com/TristanVarewijck/Block-Tech/wiki/Git-Strategie---back-end-week-2)
 - [The world of development tooling](https://github.com/TristanVarewijck/Block-Tech/wiki/The-world-of-development-tooling)
 
-## Research
+## Research :book:
 - [Progressive Enhancement](https://github.com/TristanVarewijck/Block-Tech/wiki/Front-end-week-1:-Progressive-Enhancement-findings)
 - [Linters & Formatters](https://github.com/TristanVarewijck/Block-Tech/wiki/Linters-&-Formatters)
 
-## Concept
+## Concept :art:
 - [Jobstories, Requirements, Concept & Wireframes](https://github.com/TristanVarewijck/Block-Tech/wiki/Jobstories,-Requirements,-Concept-&-Wireframes)
 
-## Front-end 
+## Front-end :high_brightness: 
 - [Codeplan ](https://github.com/TristanVarewijck/Block-Tech/wiki/Codeplan)
 - [Progress Session](https://github.com/TristanVarewijck/Block-Tech/wiki/Progress-session)
 - [Scope](https://github.com/TristanVarewijck/Block-Tech/wiki/Scope)
