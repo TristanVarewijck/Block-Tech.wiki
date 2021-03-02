@@ -9,23 +9,38 @@ Er zijn natuurlijk meer manieren maar dit zijn de manieren die ik begrijp en heb
 ## Variables
 De namen van je variables zijn heel belangrijk het moeten namelijk duidelijke en leesbare variables zijn. 
 
-Niet doen: 
+**Niet doen:** 
 
 `const fB = document.quearySelector('.filter-button');` 
 
-Doen: 
+**Doen:** 
 
 `const filterButton = document.quearySelector('.filter-button');` 
 
 Jij weet misschien wat `const fB` betekent maar buitenstaanders kunnen dit niet weten. 
 
-Linting
+## Linting
+Doormiddel van Linters kan je onenigheden uit je code verwijderen zoals: spaces, of "" in plaats van '' maar ook het goed gebruik van const en let. Het zijn dingen die je code toch beter en logischer maken. 
 
-Formatting
+**Voor Linting:**
+ 
 
-Comments
+**Na Linting:**  
 
-Translation
+## Formatting
+Door je code te 'formatten' zorg je er eigenlijk voor dat je code netjes word gemaakt doordat spaces en ruimte tussen stukken code worden gefixed na het 'formatten' is je code beter geordend en beter leesbaar. 
+
+**Voor format:**
+
+**Na format:**
+
+
+## Comments
+Om mensen je code goed te laten begrijpen is het belangrijk dat je optijd inspringt met comments. Comments maken het veel makkelijker om stukken code te begrijpen. Een comment hoeft niet lang te zijn als het maar duidelijk maakt waar het stuk code over gaat en wat het dient. 
+
+**No comment:** 
+
+**yes comment:**
 
 
 ## Resource
