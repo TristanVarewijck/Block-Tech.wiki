@@ -1,13 +1,13 @@
 ## Cheat-Sheet for writing clean code
 
-Het maakt de computer niet zoveel uit hoe je code is geschreven als het maar werkt. Maar mensen die geintreseerd zijn in jouw code omdat je er samen aan werkt of het is Open Source moeten het ook kunnen lezen. Hier kunnen we voor zorgen door het schrijven van 
+Het maakt de computer niet uit hoe je code is geschreven als het maar werkt. Maar mensen die geïnteresseerd zijn in jouw code ,omdat je er samen aan werkt of het is Open Source moeten het ook kunnen lezen. Hier kunnen we voor zorgen door het schrijven van 
 **'Clean code JavaScript'** 
 
 In dit document zal ik meerdere onderwerpen aan kaarten over hoe je clean code kan schrijven en zal ik een aantal voorbeelden laten zien. 
 Er zijn natuurlijk meer manieren maar dit zijn de manieren die ik begrijp en heb toegepast. De voorbeelden komen uit mijn eigen code. 
 
 ## Variables
-De namen van je variables zijn heel belangrijk het moeten namelijk duidelijke en leesbare variables zijn. 
+De namen van je variables zijn heel belangrijk. Het moeten namelijk duidelijke en leesbare variables zijn. 
 
 **Niet doen:** 
 
@@ -33,15 +33,18 @@ Doormiddel van Linters kan je onenigheden uit je code verwijderen zoals: spaces,
 ![afterlinting](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/lintingAfter.png) 
 
 ## Formatting
-Door je code te 'formatten' zorg je er eigenlijk voor dat je code netjes word gemaakt doordat spaces en ruimte tussen stukken code worden gefixed na het 'formatten' is je code beter geordend en beter leesbaar. 
+Door je code te 'formatten' zorg je er eigenlijk voor dat je code netjes word gemaakt, doordat spaces en ruimte tussen stukken code worden gefixed na het 'formatten' is je code beter geordend en beter leesbaar. 
 
 **Voor format:**
 
+![noFormat](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/noFormat.png)
+
 **Na format:**
 
+![yesFormat](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/yesFormat.png)
 
 ## Comments
-Om mensen je code goed te laten begrijpen is het belangrijk dat je optijd inspringt met comments. Comments maken het veel makkelijker om stukken code te begrijpen. Een comment hoeft niet lang te zijn als het maar duidelijk maakt waar het stuk code over gaat en wat het dient. 
+Om je code goed over te brengen is het belangrijk dat je op tijd inspringt met 'comments'. Comments maken het veel makkelijker om stukken code te begrijpen. Een comment hoeft niet lang te zijn als het maar duidelijk maakt waar het stuk code over gaat en wat het dient. 
 
 **No comment:** 
 
