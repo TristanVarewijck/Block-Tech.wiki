@@ -9,11 +9,11 @@ Er zijn natuurlijk meer manieren maar dit zijn de manieren die ik begrijp en heb
 ## Variables
 De namen van je variables zijn heel belangrijk. Het moeten namelijk duidelijke en leesbare variables zijn. 
 
-**Niet doen:** 
+**Not to do:** 
 
 ![varNietDoen](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/var-nietDoen.png)
 
-**Doen:** 
+**To do:** 
 
 ![varDoen](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/var-doen.png)
 
@@ -23,49 +23,60 @@ Jij weet misschien wat `const fB` betekent maar buitenstaanders kunnen dit niet 
 ## Linting
 Doormiddel van Linters kan je onenigheden uit je code verwijderen zoals: spaces, of "" in plaats van '' maar ook het goed gebruik van const en let. Het zijn dingen die je code toch beter en logischer maken. 
 
-**Voor Linting:**
+**Before:**
 
 ![Beforelinting](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/lintingBefore.png) <br>
  
 
-**Na Linting:**
+**After:**
  
 ![afterlinting](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/lintingAfter.png) 
 
 ## Formatting
 Door je code te 'formatten' zorg je er eigenlijk voor dat je code netjes word gemaakt, doordat spaces en ruimte tussen stukken code worden gefixed na het 'formatten' is je code beter geordend en beter leesbaar. 
 
-**Voor format:**
+**Before:**
 
 ![noFormat](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/noFormat.png)
 
-**Na format:**
+**After:**
 
 ![yesFormat](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/yesFormat.png)
 
 ## Comments
 Om je code goed over te brengen is het belangrijk dat je op tijd inspringt met 'comments'. Comments maken het veel makkelijker om stukken code te begrijpen. Een comment hoeft niet lang te zijn als het maar duidelijk maakt waar het stuk code over gaat en wat het dient. 
 
-**No comment:** 
+**Not to do:** 
 
 ![noComment](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/noComment.png)
 
-**yes comment:**
+**To do:**
 
 ![yesComment](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/yesComment.png)
 
 ## Avoid positional markers
 Een aanvulling voor het toevoegen van comments is dat je ze niet gebruikt om secties in je code te maken 1 regel is genoeg om het begrijpbaar te maken. Als je, je code 'clean' houd is het al begrijpbaar je hoeft je comments niet uitgebreid of heel opvallend te maken! 
 
-Niet doen:
+**Not to do:**
 
 ![avoidThis](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/avoidthis.png) 
 
-Doen: 
+**To do:** 
 
 ![doThis](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/dothis.png)
 
- 
+## Function names should say what they do
+Aangezien een functie iets in gang zet is het belangrijk om de functie naam dit te laten omschrijven zo krijg je een idee van wat de function doet en is het minder moeilijk te begrijpen. 
+
+De volgende functie laat een filter scherm verdwijnen. 
+
+**Not to do:** 
+
+![nogoodfunctionname](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/nogoodfiltername.png)
+
+**To do:**
+
+![goodfunctionname](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/goodfiltername.png)
 
 
 ## Resource
