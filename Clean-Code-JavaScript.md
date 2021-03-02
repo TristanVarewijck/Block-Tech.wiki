@@ -11,21 +11,26 @@ De namen van je variables zijn heel belangrijk het moeten namelijk duidelijke en
 
 **Niet doen:** 
 
-`const fB = document.quearySelector('.filter-button');` 
+![varNietDoen](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/var-nietDoen.png)
 
 **Doen:** 
 
-`const filterButton = document.quearySelector('.filter-button');` 
+![varDoen](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/var-doen.png)
 
+ 
 Jij weet misschien wat `const fB` betekent maar buitenstaanders kunnen dit niet weten. 
 
 ## Linting
 Doormiddel van Linters kan je onenigheden uit je code verwijderen zoals: spaces, of "" in plaats van '' maar ook het goed gebruik van const en let. Het zijn dingen die je code toch beter en logischer maken. 
 
 **Voor Linting:**
+
+![Beforelinting](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/lintingBefore.png) <br>
  
 
-**Na Linting:**  
+**Na Linting:**
+ 
+![afterlinting](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/lintingAfter.png) 
 
 ## Formatting
 Door je code te 'formatten' zorg je er eigenlijk voor dat je code netjes word gemaakt doordat spaces en ruimte tussen stukken code worden gefixed na het 'formatten' is je code beter geordend en beter leesbaar. 
@@ -40,7 +45,11 @@ Om mensen je code goed te laten begrijpen is het belangrijk dat je optijd inspri
 
 **No comment:** 
 
+![noComment](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/noComment.png)
+
 **yes comment:**
+
+![yesComment](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/yesComment.png)
 
 
 ## Resource
