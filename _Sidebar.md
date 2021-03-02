@@ -16,6 +16,7 @@
 ## Research :book:
 - [Progressive Enhancement](https://github.com/TristanVarewijck/Block-Tech/wiki/Front-end-week-1:-Progressive-Enhancement-findings)
 - [Linters & Formatters](https://github.com/TristanVarewijck/Block-Tech/wiki/Linters-&-Formatters)
+- [Clean code JavaScript](https://github.com/TristanVarewijck/Block-Tech/wiki/Clean-Code-JavaScript)
 
 ## Concept :art:
 - [Jobstories, Requirements, Concept & Wireframes](https://github.com/TristanVarewijck/Block-Tech/wiki/Jobstories,-Requirements,-Concept-&-Wireframes)
