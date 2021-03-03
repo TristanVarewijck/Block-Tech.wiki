@@ -32,3 +32,6 @@ Thats why browsers limit the things that JavaScript can do. For example: It CANT
 _"At any point where a single browser was dominant, that browser’s vendor would feel entitled to unilaterally invent new features for the Web. Since most users used the most popular browser, websites would simply start using those features—never mind the other browsers"_ 
 
 But also developers would make features that only worked on the most populair browsers so users of older browsers couldn't use those features. This is where the term browser wars came from. 
+
+## Resource 
+-[Javascript and the Browser](https://eloquentjavascript.net/13_browser.html)
