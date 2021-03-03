@@ -74,3 +74,6 @@ What we can do is serialize the data. That means it is converted into a flat des
 - All property names have to be surrounded by double quotes
 - only simple data expressions are allowed—no function calls, bindings, or anything that involves actual computation
 - Comments are not allowed in JSON
+
+## Resource 
+[Objects and Arrays](https://eloquentjavascript.net/04_data.html)
