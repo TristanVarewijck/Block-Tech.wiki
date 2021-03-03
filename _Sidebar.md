@@ -14,7 +14,7 @@
 - [The world of development tooling](https://github.com/TristanVarewijck/Block-Tech/wiki/The-world-of-development-tooling)
 
 ## Research :book:
-- [Progressive Enhancement](https://github.com/TristanVarewijck/Block-Tech/wiki/Front-end-week-1:-Progressive-Enhancement-findings)
+- [Progressive Enhancement](https://github.com/TristanVarewijck/Block-Tech/wiki/Progressive-Enhancement-findings)
 - [Linters & Formatters](https://github.com/TristanVarewijck/Block-Tech/wiki/Linters-&-Formatters)
 - [Clean code JavaScript](https://github.com/TristanVarewijck/Block-Tech/wiki/Clean-Code-JavaScript)
 
