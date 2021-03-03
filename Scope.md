@@ -1,9 +1,7 @@
-# Scope
-
 ## Local scope 
 _"Variables within a function become local to that function"_
 
-Local Variables have function scope and can only be accessed within the function. 
+Local variables have function scope and can only be accessed within the function. 
 (so if you call a variable with function scope outside of the function then it will give you an error and the variable will not run) 
 
 **Code Example:** 
@@ -45,7 +43,7 @@ console.log(favoriteFastfood);
 In both cases the variable value from `let favoriteFastfood` will print out. 
 
 ## NOTE about global scope
-If we assign a value to a variable that has not been declared befor it will automaticcly become global. I think this is better to explain if i show you with a code example: 
+If we assign a value to a variable that has not been declared before it will automatically become global. I think this is better to explain if i show you with a code example: 
 
 **Code example:** 
 
