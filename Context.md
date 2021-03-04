@@ -66,19 +66,8 @@ console.log(fy());
 
 De context van de functions is op te halen met zowel window als met this de value die word gelogged is de context waarmee de function is gemaakt / aangeroepen. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+## Conclusie 
+Ik begrijp de context nog niet helemaal want heb ook geen idee wat je er dan dus mee kan bereiken ik ga hier zeker verder onderzoek naar doen maar voor nu laat ik dit even bezinken voordat ik verder ga. 
 
 
 ## Resource 
