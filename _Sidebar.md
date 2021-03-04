@@ -25,3 +25,5 @@
 - [Codeplan ](https://github.com/TristanVarewijck/Block-Tech/wiki/Codeplan)
 - [Scope](https://github.com/TristanVarewijck/Block-Tech/wiki/Scope)
 - [Context](https://github.com/TristanVarewijck/Block-Tech/wiki/Context)
+- [Hoisting](https://github.com/TristanVarewijck/Block-Tech/wiki/Hoisting)
+- [Closures]
