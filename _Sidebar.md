@@ -26,4 +26,4 @@
 - [Scope](https://github.com/TristanVarewijck/Block-Tech/wiki/Scope)
 - [Context](https://github.com/TristanVarewijck/Block-Tech/wiki/Context)
 - [Hoisting](https://github.com/TristanVarewijck/Block-Tech/wiki/Hoisting)
-- [Closures]
+- [Closures](https://github.com/TristanVarewijck/Block-Tech/wiki/Closures)
