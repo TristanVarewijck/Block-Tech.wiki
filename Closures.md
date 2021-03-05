@@ -32,7 +32,25 @@ The second function has acces to the function where its in and has a global acce
 ## Note 
 return holds a value that you can use later when you want to save or reuse a function that uses return. 
 
+Code example:
+ 
+```
+let firstNumber = 4; 
+let secondNumber = 3; 
+
+function add(n1, n2){ 
+return n1 + n2; 
+} 
+
+const sum = add(firstNumber, secondNumber); 
+console.log(sum) // 7;
+``` 
+
+We made a function with two parameters en saved the calculation to a return statement. At this point this doesn't mean anything because the parameters have no value. But when we save this function to a variable in this case `const` we also added two different parameters to it with a value. The `return` statement sees this and now also holds a value that is saved to sum. 
+
+
 ## Resource
 - [JavaScript Closure | JavaScript Closure Explained | JavaScript Tutorial For Beginners | Simplilearn](https://www.youtube.com/watch?v=O6GS_mjlpz0)
 - [return](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return)
 - [A simple guide to help you understand closures in JavaScript](https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4)
+- [JavaScript - Functions - Return](https://www.youtube.com/watch?v=FioqUnOGlq8)
