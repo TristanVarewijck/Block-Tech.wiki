@@ -29,6 +29,9 @@ console.log(sum) // 30
 
 The second function has acces to the function where its in and has a global acces thats why this work so well together. and this possible with the JavaScript feature Closure.
 
+## Note 
+return holds a value that you can use later when you want to save or reuse a function that uses return. 
+
 ## Resource
 - [JavaScript Closure | JavaScript Closure Explained | JavaScript Tutorial For Beginners | Simplilearn](https://www.youtube.com/watch?v=O6GS_mjlpz0)
 - [return](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return)
