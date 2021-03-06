@@ -66,20 +66,13 @@ Photo source: [UI Design 2](https://dribbble.com/shots/5820435-Dating-App-Concep
 Mijn concept is een app waarmee je nieuwe mensen uit de buurt kan ontmoeten door samen een activiteit te doen. De activiteiten zijn gratis en kan je doen op ieder moment denk aan: fietsen, wandelen, hardlopen etc. Het is de bedoeling dat gebruikers kunnen instellen waar ze wonen, welke activiteit ze prefereren die in de app staan en hoelang ze dit willen doen. Gebruikers kunnen op deze punten filteren om zo een geschikte match te zoeken. Wanneer een gebruiker een groep heeft gevonden dan kan hij / zij een berichtje zich inschrijven of een bericht sturen naar de groep-maker om wat meer vragen te stellen. Als je, je niet in de app bevindt dat kan de gebruiker push-meldingen ontvangen wanneer hij <br> / Op de app kan je een groep maken of een groep zoeken om mee te doen met deze activiteiten. De groepen worden voorgesteld op basis van filters / 
 
 ## Wireframes
-![](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/Empty%20State.png)
-![](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/Ideal%20State.png)<br> **1. Login** 
-<br>
-![](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/Uit-de-app.png)
-![](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/In-de-app.png)
 
-**2. Push-notifications**
+Voor dit project zal ik dus een filter-systeem maken. Ik heb dit al Hi-Fi uitgewerkt van hoe ik ongeveer wil dat het eruit komt te zien natuurlijk kan dit in het uiteindelijke resultaat afwijken maar dit is wel de rode draad die ik wil aanhouden. 
 
-## Conclusie 
+![homescreen ui](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/design-homepage.png)
+![filter ui](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/design-filter.png) 
 
-Voor dit project ga ik de **filter-feature** maken. 
- 
-
-Bronnenlijst: 
+## Resources: 
 1. Klement, A. (2018, 3 juli). Replacing The User Story With The Job Story - Jobs to be Done. Medium. https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
 2. Requirements List. https://www.cmdmethods.nl/cards/stepping-stones/requirement-list
 
