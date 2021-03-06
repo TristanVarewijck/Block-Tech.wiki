@@ -24,7 +24,7 @@ Context: User point of view.
 
 ## Requirements List. 
 
-Ik heb gekozen om verder te gaan met de Jobstory "Filtering" als rede hiervoor is dat een filter heel belangrijk is in een app / website en het me dus interessant lijkt hoe je zoiets kan maken (achter de schermen). Mijn eerste keus was eigenlijk inloggen maar ik had als tip mee gekregen om een andere Jobstory te kiezen, omdat inloggen erg lastig kan zijn voor mensen die nog nooit iets met 'back-end' hebben gedaan.  
+Ik heb gekozen om verder te gaan met de Jobstory _**"Filtering"**_ als rede hiervoor is dat een Filter heel belangrijk is in een app / website en het me dus interessant lijkt hoe je zoiets kan maken (achter de schermen). Mijn eerste keus was eigenlijk inloggen maar ik had als tip mee gekregen om een andere Jobstory te kiezen, omdat inloggen erg lastig kan zijn voor mensen die nog nooit iets met 'back-end' hebben gedaan.  
 
 Mijn uiteindelijke filter systeem moet uiteraard kunnen filteren op verschillende criteria. De criteria waar dit systeem op kan filteren zijn:  
 - Distance 
@@ -39,7 +39,7 @@ Voorbeelden van 'simpele' filter systemen (om inspiratie op te doen):
 
 ### 1. Tinder.
 
-Wat ik goed vind aan het filter-systeem van Tinder is dat het heel simpel is en makkelijk te gebruiken. Ook hebben ze enkel het benodigde in het filter systeem op genomen.  
+Wat ik goed vind aan het filter-systeem van Tinder is dat het heel simpel is en makkelijk te gebruiken. Ook hebben ze enkel het benodigde in het filter systeem opgenomen.  
  
 ![Tinder benchmark](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/Tinder-benchmark.jpg)
 
@@ -56,7 +56,7 @@ Photo source: [UI Design 1](https://i.pinimg.com/originals/fc/05/fb/fc05fb62f0a1
 
 ### 3. UI Design 2.
 
-Wat ik erg goed en interessant vind is dat dit filtersysteem niet een aparte pagina is maar over de home pagina heen glijd. Dus je word niet helemaal omgeleid naar een aparte pagina waar je kan filteren maar je blijft als het ware op de zelfde pagina maar dan zijn de resultaten veranderd op basis van de filters. 
+Wat ik erg goed vindt is dat dit filtersysteem niet een aparte pagina is maar over de home pagina heen glijd. Dus je word niet helemaal omgeleid naar een aparte pagina waar je kan filteren maar je blijft als het ware op de zelfde pagina maar dan zijn de resultaten veranderd op basis van de filters. 
  
 ![UI idea 2](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/UI-idea.2.benchmark.jpg)
 
@@ -71,6 +71,8 @@ Voor dit project zal ik dus een filter-systeem maken. Ik heb dit al Hi-Fi uitgew
 
 ![homescreen ui](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/design-homepage.png)
 ![filter ui](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/design-filter.png) 
+
+De gebruiker kan dus door op de filter knop te drukken een uitklapbare filter tevoorschijn halen die over de pagina heen gaat in deze pagina kan de gebruiker dan dus filteren en vervolgens de filter pagina weer sluiten en dan krijgt hij/zij alleen nog resultaten te zien die aansluiten op de door de gebruiker gekozen criteria. 
 
 ## Resources: 
 1. Klement, A. (2018, 3 juli). Replacing The User Story With The Job Story - Jobs to be Done. Medium. https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
