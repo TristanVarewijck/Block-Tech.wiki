@@ -38,16 +38,29 @@ Daarnaast moet dit filter systeem dus alle matchende data naar voren brengen die
 Voorbeelden van 'simpele' filter systemen (om inspiratie op te doen): 
 
 ### 1. Tinder.
+
+Wat ik goed vind aan het filter-systeem van Tinder is dat het heel simpel is en makkelijk te gebruiken. Ook hebben ze enkel het benodigde in het filter systeem op genomen.  
  
 ![Tinder benchmark](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/Tinder-benchmark.jpg)
 
-### 2. UI design 1. 
+Photo source: [Tinde filter-system](https://img.gadgethacks.com/img/96/09/63624497223640/0/reorder-profiles-reset-matches-tinder.w1456.jpg)
 
-### 3. UI design 2. 
+### 2. UI Design 1.
+
+Een beetje hetzelfde verhaal als het filter-systeem van Tinder, namelijk een heel clean en makkelijk design die ik eigenlijk zelf ook wil aanhouden. 
+
+![UI idea 1](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/UI-idea.benchmark.png)
+
+Photo source: [UI Design 1](https://i.pinimg.com/originals/fc/05/fb/fc05fb62f0a16a69dfaf04818bffabae.png)
 
 
+### 3. UI Design 2.
 
+Wat ik erg goed en interessant vind is dat dit filtersysteem niet een aparte pagina is maar over de home pagina heen glijd. Dus je word niet helemaal omgeleid naar een aparte pagina waar je kan filteren maar je blijft als het ware op de zelfde pagina maar dan zijn de resultaten veranderd op basis van de filters. 
+ 
+![UI idea 2](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/UI-idea.2.benchmark.jpg)
 
+Photo source: [UI Design 2](https://dribbble.com/shots/5820435-Dating-App-Concept-Design-V2)
 
 ## Concept - 'ActiveTogether'
 Mijn concept is een app waarmee je nieuwe mensen uit de buurt kan ontmoeten door samen een activiteit te doen. De activiteiten zijn gratis en kan je doen op ieder moment denk aan: fietsen, wandelen, hardlopen etc. Het is de bedoeling dat gebruikers kunnen instellen waar ze wonen, welke activiteit ze prefereren die in de app staan en hoelang ze dit willen doen. Gebruikers kunnen op deze punten filteren om zo een geschikte match te zoeken. Wanneer een gebruiker een groep heeft gevonden dan kan hij / zij een berichtje zich inschrijven of een bericht sturen naar de groep-maker om wat meer vragen te stellen. Als je, je niet in de app bevindt dat kan de gebruiker push-meldingen ontvangen wanneer hij <br> / Op de app kan je een groep maken of een groep zoeken om mee te doen met deze activiteiten. De groepen worden voorgesteld op basis van filters / 
