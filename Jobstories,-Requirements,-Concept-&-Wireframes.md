@@ -24,27 +24,20 @@ Context: User point of view.
 
 ## Requirements List. 
 
-De jobstory's die ik heb gekozen en waar ik nog tussen twijfel. Ik zal voor iedere Jobstory een _requirements list_ opstellen: <br> 
-**1. Log-in & Registration**
-- Inloggen / uitloggen 
-- Wachtwoord vergeten 
-- Wachtwoord onthouden of opslaan
-- Wachtwoord wijzigen 
-- Login met Facebook / Google account
+Ik heb gekozen om verder te gaan met de Jobstory "Filtering" als rede hiervoor is dat een filter heel belangrijk is in een app / website en het me dus interessant lijkt hoe je zoiets kan maken (achter de schermen). Mijn eerste keus was eigenlijk inloggen maar ik had als tip mee gekregen om een andere Jobstory te kiezen, omdat inloggen erg lastig kan zijn voor mensen die nog nooit iets met 'back-end' hebben gedaan.  
 
-**2. Push-notifications**
-- Aan / uit 
-- In en uit de app bij een match
-- In en uit de app bij een bericht
-- Updates 
-- Reminder (bijv. 24 uur inactief) 
+Mijn uiteindelijke filter systeem moet uiteraard kunnen filteren op verschillende criteria. De criteria waar dit systeem op kan filteren zijn:  
+- Distance 
+- Activities 
+- Duration 
+- Attendence 
 
-## 3. Filtering 
-- afstand 
-- activiteit 
-- tijdsduur 
-- aantal mensen 
-- datum 
+Daarnaast moet dit filter systeem dus alle matchende data naar voren brengen die worden opgezocht doormiddel van het versturen van het 'filter form" 
+
+Voorbeelden van 'simpele' filter systemen (om inspiratie op te doen): 
+
+
+
 
 
 ## Concept - 'ActiveTogether'
