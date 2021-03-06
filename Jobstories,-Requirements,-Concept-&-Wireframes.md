@@ -34,7 +34,16 @@ Mijn uiteindelijke filter systeem moet uiteraard kunnen filteren op verschillend
 
 Daarnaast moet dit filter systeem dus alle matchende data naar voren brengen die worden opgezocht doormiddel van het versturen van het 'filter form" 
 
+## Examples
 Voorbeelden van 'simpele' filter systemen (om inspiratie op te doen): 
+
+### 1. Tinder.
+ 
+![Tinder benchmark](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/Tinder-benchmark.jpg)
+
+### 2. UI design 1. 
+
+### 3. UI design 2. 
 
 
 
