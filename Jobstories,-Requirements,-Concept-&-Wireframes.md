@@ -43,7 +43,7 @@ Wat ik goed vind aan het filter-systeem van Tinder is dat het heel simpel is en 
  
 ![Tinder benchmark](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/Tinder-benchmark.jpg)
 
-Photo source: [Tinde filter-system](https://img.gadgethacks.com/img/96/09/63624497223640/0/reorder-profiles-reset-matches-tinder.w1456.jpg)
+Photo source: [Tinde filter-system](https://img.gadgethacks.com/img/96/09/63624497223640/0/reorder-profiles-reset-matches-tinder.w1456.jpg) | Nick Epson (2018)
 
 ### 2. UI Design 1.
 
@@ -51,14 +51,14 @@ Een beetje hetzelfde verhaal als het filter-systeem van Tinder, namelijk een hee
 
 ![UI idea 1](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/UI-idea.benchmark.png)
 
-Photo source: [UI Design 1](https://i.pinimg.com/originals/fc/05/fb/fc05fb62f0a16a69dfaf04818bffabae.png)
+Photo source: [UI Design 1](https://i.pinimg.com/originals/fc/05/fb/fc05fb62f0a16a69dfaf04818bffabae.png) | Dribbble, Megan
 
 
 ### 3. UI Design 2.
 
 Wat ik erg goed vindt is dat dit filtersysteem niet een aparte pagina is maar over de home pagina heen glijd. Dus je word niet helemaal omgeleid naar een aparte pagina waar je kan filteren maar je blijft als het ware op de zelfde pagina maar dan zijn de resultaten veranderd op basis van de filters. 
  
-![UI idea 2](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/UI-idea.2.benchmark.jpg)
+![UI idea 2](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/UI-idea.2.benchmark.jpg) Dribbble, Mahima Majahan
 
 Photo source: [UI Design 2](https://dribbble.com/shots/5820435-Dating-App-Concept-Design-V2)
 
@@ -75,8 +75,9 @@ Voor dit project zal ik dus een filter-systeem maken. Ik heb dit al Hi-Fi uitgew
 De gebruiker kan dus door op de filter knop te drukken een uitklapbare filter tevoorschijn halen die over de pagina heen gaat in deze pagina kan de gebruiker dan dus filteren en vervolgens de filter pagina weer sluiten en dan krijgt hij/zij alleen nog resultaten te zien die aansluiten op de door de gebruiker gekozen criteria. 
 
 ## Resources: 
-1. Klement, A. (2018, 3 juli). Replacing The User Story With The Job Story - Jobs to be Done. Medium. https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
-2. Requirements List. https://www.cmdmethods.nl/cards/stepping-stones/requirement-list
+
+- [Replacing The User Story With The Job Story - Jobs to be Done](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27) | Klement, A (2018)
+- [Requirements List](https://www.cmdmethods.nl/cards/stepping-stones/requirement-list) | CMD Methodspack
 
 
 
