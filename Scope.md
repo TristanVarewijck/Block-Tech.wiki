@@ -65,4 +65,4 @@ The variable `myName` is a global scope because it has never been declared befor
 ## Resource 
 - [A Simple Explanation of Scope in JavaScript](https://dmitripavlutin.com/javascript-scope/#:~:text=The%20scope%20is%20an%20important,of%20variables%20is%20a%20must.) | Dmitri Pavlutin (2020)
 - [JavaScript Scope](https://www.w3schools.com/js/js_scope.asp) | W3Schools
-- [Scope in JavaScript](https://www.tutorialsteacher.com/javascript/scope-in-javascript) TutorialsTeacher
+- [Scope in JavaScript](https://www.tutorialsteacher.com/javascript/scope-in-javascript) | TutorialsTeacher
