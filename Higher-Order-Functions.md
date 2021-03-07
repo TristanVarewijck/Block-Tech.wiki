@@ -40,7 +40,7 @@ Ik weet dat je `forEach` voor een loop kan gebruiken en dat je in combinatie van
 Ik snapte maar bar weinig van dit artikel juist door alle voorbeelden werd het nog verwarrender, het waren namelijk allemaal stukken code die ik nog nooit heb gezien. Wat ik wel interessant vond zijn het filteren arrays omdat ik denk dat ik dit ook wel zou kunnen gebruiken en abstraction dat je de dezelfde code kan schrijven op een manier die efficiënter is. 
 
 ## Resource 
-- [High-Order Functions](https://eloquentjavascript.net/05_higher_order.html)
+- [High-Order Functions](https://eloquentjavascript.net/05_higher_order.html) | Eloquent JavaScript 3rd edition (2018)
 - [Understanding Higher-Order Functions in JavaScript](https://blog.bitsrc.io/understanding-higher-order-functions-in-javascript-75461803bad#:~:text=Higher%20order%20functions%20are%20functions,returns%20the%20function%20as%20output.)
 
 
