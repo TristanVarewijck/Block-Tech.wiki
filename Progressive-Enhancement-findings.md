@@ -25,10 +25,11 @@ Wanneer de script nu niet laden krijgt de gebruiker tenminste de HTML te zien en
 
 
 ## Source list:
-* freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
 
-* Wikipedia contributors. (2021, 13 januari). Progressive enhancement. Wikipedia. https://en.wikipedia.org/wiki/Progressive_enhancement
+- [What is Progressive Enhancement, and why it matters](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/) | FreeCodeCamp (2018)
 
-* Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2020, 15 september). developer.mozilla. https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+- [Progressive Enhancement](https://en.wikipedia.org/wiki/Progressive_enhancement) | Wikipedia contributors (2021)
 
-* Ontwikkelen met progressive enhancement · Fronteers. (2015, 18 mei). Fronteers. https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
+- [Progressive Enhancement MDN web Docs](developer.mozilla. https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement) | MDN (2020)
+
+- [Ontwikkelen met progressive enhancement](https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement) | Fronteers (2015)
