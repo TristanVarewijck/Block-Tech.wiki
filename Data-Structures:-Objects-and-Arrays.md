@@ -76,4 +76,5 @@ What we can do is serialize the data. That means it is converted into a flat des
 - Comments are not allowed in JSON
 
 ## Resource 
-[Objects and Arrays](https://eloquentjavascript.net/04_data.html)
+- [Objects and Arrays](https://eloquentjavascript.net/04_data.html) | Eloquent JavaScript
+3rd edition (2018)
