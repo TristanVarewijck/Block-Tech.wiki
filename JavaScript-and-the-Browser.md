@@ -10,7 +10,7 @@ The <strong> Transmission Transfer Protocol (TTP) </strong> ensures that the sho
 The Worldwide web is a set of protocols that allows us to visit webpages using the browser.
 Each document on the Web is named by a <strong> Uniform Resource Locator (URL) </strong>, which looks something like this: 
 
-http://eloquentjavascript.net/13_browser.html
+http://eloquentjavascript.net/13_browser.html | Eloquent JavaScript 3rd edition (2018)
 
 If you type this URL into your browser’s address bar, the browser will try to display the document at that URL <br>
 **First:** The browser needs to find out what eloquentjavascript.net refers to. <br> 
@@ -34,4 +34,4 @@ _"At any point where a single browser was dominant, that browser’s vendor woul
 But also developers would make features that only worked on the most populair browsers so users of older browsers couldn't use those features. This is where the term browser wars came from. 
 
 ## Resource 
--[Javascript and the Browser](https://eloquentjavascript.net/13_browser.html)
+-[Javascript and the Browser](https://eloquentjavascript.net/13_browser.html) | Eloquent JavaScript 3rd edition (2018)
