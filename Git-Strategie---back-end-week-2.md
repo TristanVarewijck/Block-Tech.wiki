@@ -71,11 +71,11 @@ What are the **req** and **res** **parameters**?
 
 ## Resources 
 
-- [Git Tips](https://github.com/git-tips/tips)
-- [Git Flight Rules](https://github.com/k88hudson/git-flight-rules/)
-- [App instance](https://cloud.google.com/appengine/docs/standard/java/how-instances-are-managed)
-- [app.get](https://www.geeksforgeeks.org/express-js-app-get-request-function/#:~:text=The%20app.,the%20middleware%20to%20your%20application.)
-- [req, res and parameters](https://stackoverflow.com/questions/4696283/what-are-res-and-req-parameters-in-express-functions#:~:text=3%20Answers&text=req%20is%20an%20object%20containing,parameters%20can%20be%20named%20anything.)
+- [Git Tips](https://github.com/git-tips/tips) | GitHub, hemanth
+- [Git Flight Rules](https://github.com/k88hudson/git-flight-rules/) Github, RichardLitt
+- [App instance](https://cloud.google.com/appengine/docs/standard/java/how-instances-are-managed) | Google Cloud
+- [app.get](https://www.geeksforgeeks.org/express-js-app-get-request-function/#:~:text=The%20app.,the%20middleware%20to%20your%20application.) | GeeksforGeeks (2020)
+- [req, res and parameters](https://stackoverflow.com/questions/4696283/what-are-res-and-req-parameters-in-express-functions#:~:text=3%20Answers&text=req%20is%20an%20object%20containing,parameters%20can%20be%20named%20anything.) | Stackoverflow (2011)
 
 
 
