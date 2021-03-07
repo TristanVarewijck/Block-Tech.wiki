@@ -43,8 +43,7 @@ Ik ben zeker dat ik ESlint ga gebruiken dat is namelijk echt super handig! prett
 
 ## Resource: 
 
-- [Getting Started with ESLint](https://eslint.org/docs/user-guide/getting-started)
-- [What Is Lint Code? And Why Is Linting Important?](https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important)
-- [Code Formatting and Code Comments – A Beginner’s Guide to Do It Right](https://torquemag.io/2019/07/code-formatting-guide/)
-- [Code Formatting Patterns](http://c2.com/ppr/formatting.html)
+- [Getting Started with ESLint](https://eslint.org/docs/user-guide/getting-started) | ESlint, Getting Started
+- [What Is Lint Code? And Why Is Linting Important?](https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important) | Richard Bellairs (2019)
+- [Code Formatting and Code Comments – A Beginner’s Guide to Do It Right](https://torquemag.io/2019/07/code-formatting-guide/) | Community (2019)
 
