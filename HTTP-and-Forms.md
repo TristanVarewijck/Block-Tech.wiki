@@ -36,5 +36,5 @@ Een form vind als eerste plaats in een HTML bestand een form word gemaakt door i
 _"Simple HTML pages with a bit of JavaScript can be a great format for “mini applications”—small helper programs that automate basic tasks. By connecting a few form fields with event handlers, you can do anything from converting between centimeters and inches to computing passwords from a master password and a website name."_
 
 ## Resource: 
-- [HTTP and Forms](https://eloquentjavascript.net/18_http.html)
+- [HTTP and Forms](https://eloquentjavascript.net/18_http.html) | Eloquent JavaScript 3rd edition (2018)
 
