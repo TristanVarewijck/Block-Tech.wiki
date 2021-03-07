@@ -31,7 +31,7 @@ Wanneer een element gefocust is door er doorheen te 'tabben' dan activeert er ee
 wanneer een webpagina klaar is met inladen, dan word de 'load' event geactiveerd, een default event is dat je script automatische zal gaan inladen. Maar er kunnen ook animaties automatische starten die het load event dragen. 
 
 ## Resource 
-- [Handling Events](https://eloquentjavascript.net/15_event.html)
+- [Handling Events](https://eloquentjavascript.net/15_event.html) | Eloquent JavaScript 3rd edition (2018)
  
 
 
