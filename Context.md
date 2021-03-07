@@ -71,7 +71,9 @@ Ik begrijp de context nog niet helemaal want heb ook geen idee wat je er dan dus
 
 
 ## Resource 
-- [Understanding Context in JS](https://medium.com/swlh/understanding-context-in-js-eceb5ef1fa75)
-- [Understand the context in javascript](https://www.youtube.com/watch?v=_JMXlGt3OSo)
-- [this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)
-- [What is the Difference Between Scope and Context in JavaScript?](https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/#:~:text=Context%20is%20related%20to%20objects,to%20which%20a%20function%20belongs.)
+- [Understanding Context in JS](https://medium.com/swlh/understanding-context-in-js-eceb5ef1fa75) | Lauren Cunningham
+ (2020)
+- [Understand the context in javascript](https://www.youtube.com/watch?v=_JMXlGt3OSo) | Hitesh Choudhary
+(2020)
+- [this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) | MDN web docs (2021)
+- [What is the Difference Between Scope and Context in JavaScript?](https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/#:~:text=Context%20is%20related%20to%20objects,to%20which%20a%20function%20belongs.) | kevin chisholm (2020)
