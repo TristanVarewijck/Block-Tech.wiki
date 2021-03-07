@@ -50,7 +50,7 @@ We made a function with two parameters en saved the calculation to a return stat
 
 
 ## Resource
-- [JavaScript Closure | JavaScript Closure Explained | JavaScript Tutorial For Beginners | Simplilearn](https://www.youtube.com/watch?v=O6GS_mjlpz0)
-- [return](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return)
-- [A simple guide to help you understand closures in JavaScript](https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4)
-- [JavaScript - Functions - Return](https://www.youtube.com/watch?v=FioqUnOGlq8)
+- [JavaScript Closure | JavaScript Closure Explained | JavaScript Tutorial For Beginners | Simplilearn](https://www.youtube.com/watch?v=O6GS_mjlpz0) Simpellearn (2020)
+- [return](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return) | MDN web docs (2021)
+- [A simple guide to help you understand closures in JavaScript](https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4) Prashant Ram (2018)
+- [JavaScript - Functions - Return](https://www.youtube.com/watch?v=FioqUnOGlq8) | cs learning (2017)
