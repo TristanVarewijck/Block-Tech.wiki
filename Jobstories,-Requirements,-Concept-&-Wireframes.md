@@ -51,7 +51,7 @@ Een beetje hetzelfde verhaal als het filter-systeem van Tinder, namelijk een hee
 
 ![UI idea 1](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/UI-idea.benchmark.png)
 
-Photo source: [UI Design 1](https://i.pinimg.com/originals/fc/05/fb/fc05fb62f0a16a69dfaf04818bffabae.png) | Dribbble, Megan
+Photo source: [UI Design 1](https://nl.pinterest.com/mntaylor0063/filter/) | Dribbble, Megan
 
 
 ### 3. UI Design 2.
