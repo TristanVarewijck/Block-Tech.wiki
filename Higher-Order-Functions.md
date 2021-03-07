@@ -41,7 +41,8 @@ Ik snapte maar bar weinig van dit artikel juist door alle voorbeelden werd het n
 
 ## Resource 
 - [High-Order Functions](https://eloquentjavascript.net/05_higher_order.html) | Eloquent JavaScript 3rd edition (2018)
-- [Understanding Higher-Order Functions in JavaScript](https://blog.bitsrc.io/understanding-higher-order-functions-in-javascript-75461803bad#:~:text=Higher%20order%20functions%20are%20functions,returns%20the%20function%20as%20output.)
+- [Understanding Higher-Order Functions in JavaScript](https://blog.bitsrc.io/understanding-higher-order-functions-in-javascript-75461803bad#:~:text=Higher%20order%20functions%20are%20functions,returns%20the%20function%20as%20output.) | Sukhjinder Arora (2018)
+
 
 
 
