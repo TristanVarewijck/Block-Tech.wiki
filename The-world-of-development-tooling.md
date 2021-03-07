@@ -11,7 +11,7 @@ Zelf gebruik ik al een aantal _extensions_ zoals: live-server, auto-save, en een
 Als laatst heb ik gekeken naar _CLI's and configurations_. Ik moet toegeven dat ik dit niet heel interessant vind eigenlijk meer 'saai' als ik eerlijk ben vond het ook moeilijk om hier wat van op te steken omdat mijn gevoel zegt dat ik dit niet vaak zal gebruiken in mijn code editor.
  
 ## Resources
-- [Color Themes](https://code.visualstudio.com/docs/getstarted/themes)
-- [Settings](https://code.visualstudio.com/docs/getstarted/settings)
-- [Extensions ](https://marketplace.visualstudio.com/)
-- [Prompt](https://github.com/denysdovhan/spaceship-prompt)
+- [Color Themes](https://code.visualstudio.com/docs/getstarted/themes) | Visual Studio Code (2021)
+- [User and Workspace Settings](https://code.visualstudio.com/docs/getstarted/settings) | Visual Studio Code (2021)
+- [Extensions for the Visual Studio family of products](https://marketplace.visualstudio.com/) | VisualStudio, Marketplace
+- [Spaceship-Prompt](https://github.com/denysdovhan/spaceship-prompt) | GitHub, denysdovhan
