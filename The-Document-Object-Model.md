@@ -29,7 +29,7 @@ The `querySelectorAll` method, which is defined both on the document object and 
 The `querySelector` method (without the All part) works in a similar way. This one is useful if you want a specific, single element. It will return only the first matching element or null when no element matches.
 
 ### Resource
-- [The Document Object Model](https://eloquentjavascript.net/14_dom.html)
+- [The Document Object Model](https://eloquentjavascript.net/14_dom.html) | Eloquent JavaScript 3rd edition (2018)
 
 
 
