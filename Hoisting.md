@@ -43,5 +43,5 @@ You can make a variabel without a value... and you can assign it later in a glob
 - Function expressions and arrow functions aren’t hoisted.
 
 ## Resource
-- [JavaScript Hoisting](https://www.w3schools.com/js/js_hoisting.asp)
-- [JavaScript Hoisting](https://www.javascripttutorial.net/javascript-hoisting/)
+- [JavaScript Hoisting](https://www.w3schools.com/js/js_hoisting.asp) | W3Schools
+- [JavaScript Hoisting](https://www.javascripttutorial.net/javascript-hoisting/) | JavaScript Tutorial
