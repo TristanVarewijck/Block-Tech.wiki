@@ -81,5 +81,5 @@ De volgende functie laat een filter scherm verdwijnen.
 
 ## Resource
 
-- [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript#formatting) 
+- [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript#formatting) | GitHub, ryanmcdermott 
 
