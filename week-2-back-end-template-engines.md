@@ -50,8 +50,8 @@ In de les zal ik nog de mening vragen van de docent of dit wel echt de meest cor
 
 ## Resources
 
-- [What is a template engines? (Jade & EJS)](https://www.youtube.com/watch?v=mDvTWYc4b7g)
-- [Handlebars.js](https://www.npmjs.com/package/handlebars)
-- [What are the pros and cons of both Jade and EJS for Node.js templating?](https://stackoverflow.com/questions/16513168/what-are-the-pros-and-cons-of-both-jade-and-ejs-for-node-js-templating)
-- [NodeJS For Beginners: Getting Started With EJS Templates With Express](https://www.youtube.com/watch?v=VM-2xSaDxJc&t=86s)
-- [Jade Template Engine](https://www.tutorialsteacher.com/nodejs/jade-template-engine)
+- [What is a template engines? (Jade & EJS)](https://www.youtube.com/watch?v=mDvTWYc4b7g) | Nikolaj Storgaard Pedersen (2015)
+- [Handlebars.js](https://www.npmjs.com/package/handlebars) | Public (2021)
+- [What are the pros and cons of both Jade and EJS for Node.js templating?](https://stackoverflow.com/questions/16513168/what-are-the-pros-and-cons-of-both-jade-and-ejs-for-node-js-templating) | Stackoverflow (2014)
+- [NodeJS For Beginners: Getting Started With EJS Templates With Express](https://www.youtube.com/watch?v=VM-2xSaDxJc&t=86s) | NoobCoder (2018)
+- [Jade Template Engine](https://www.tutorialsteacher.com/nodejs/jade-template-engine) | TutorialsTeacher
