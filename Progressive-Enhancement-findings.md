@@ -27,9 +27,6 @@ Wanneer de script nu niet laden krijgt de gebruiker tenminste de HTML te zien en
 ## Source list:
 
 - [What is Progressive Enhancement, and why it matters](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/) | FreeCodeCamp (2018)
-
 - [Progressive Enhancement](https://en.wikipedia.org/wiki/Progressive_enhancement) | Wikipedia contributors (2021)
-
 - [Progressive Enhancement MDN web Docs](developer.mozilla. https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement) | MDN (2020)
-
 - [Ontwikkelen met progressive enhancement](https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement) | Fronteers (2015)
