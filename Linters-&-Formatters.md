@@ -6,7 +6,12 @@
 ### What is linting? 
 _Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool (otherwise known as linter). A lint tool is a basic static code analyzer._ (Richard Bellairs, 2019)
 
-Met een linter kan je dus bugs, onnodige code en slordigheid voorkomen in je javascript code. Na mijn onderzoek ben ik erachter gekomen dat ESlint by far de meest gebruikte linter is. Ik heb deze dan ook toegepast in mijn project en ook echt al gebruikt om mijn code op te schonen. 
+Met een linter kan je dus bugs, onnodige code en slordigheid voorkomen in je javascript code. Na mijn onderzoek ben ik erachter gekomen dat ESlint by far de meest gebruikte linter is. Ik heb deze dan ook toegepast in mijn project en ook echt al gebruikt om mijn code op te schonen.
+
+### Experience
+Voordat ik eslint had gebruikt dacht ik al dat mijn code niet veel zal veranderen omdat ik het er prima uit vond zien maar het bleek dus dat me code veel slordigheid had en die is er nu volledig uit en dat is super fijn.  
+
+**Example:**
 
 ### Commands: 
 
@@ -24,6 +29,12 @@ Met code formatter maak je, je code beter leesbaar, kleiner en verzorgd. Het kan
 
 Onderzochte formatter:  
 - Prettier.io 
+
+### Experience 
+Na het toepassen van Prettier ben ik eigenlijk merendeels tevreden me CSS ziet er erg verzorgd uit en ook me HTML is prima verwerkt. Waar ik niet veel verschil in zie is me Javascript maar dat komt denk ik omdat ik de eslint daar al op losgelaten had. 
+
+**Example:** 
+
 
 ### Prettier.io 
 Prettier werkt voor meerdere front-end talen (HTML, CSS & JavaScript) maar ook een aantal back-end talen. 
