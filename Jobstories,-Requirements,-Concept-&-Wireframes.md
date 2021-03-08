@@ -19,7 +19,7 @@ Context: User point of view.
 **Wanneer** ik een match gevonden heb en het klikt tussen ons twee **wil ik** graag een berichtje sturen **zodat ik** in contact kan komen met mijn match. 
 
 ### 5. Filtering 
-**Wanneer** ik van plan ben om te gaan zoeken naar een match **wil ik** instellen dan hij/zij max. 30km van me af woont, **zodat ik** opzoek kan gaan naar matches die niet te ver weg wonen.
+**Wanneer** ik van plan ben om te gaan zoeken naar een match **wil ik** instellen dat een groep maximaal 20 mensen toelaat, **zodat ik** opzoek kan gaan naar groepen met niet al te veel mensen.
 
 
 ## Requirements List. 
