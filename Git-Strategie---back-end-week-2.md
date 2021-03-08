@@ -40,7 +40,7 @@ git-commands die ook bij de strategie horen maar niet altijd van toepassing zijn
 
 * `git status `
 * `git log `
-* `git branch `
+* `git checkout `
 
 git-commands die vaak een enkele keer nodig zijn: 
 
