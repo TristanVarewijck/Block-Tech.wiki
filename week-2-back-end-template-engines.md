@@ -4,7 +4,7 @@ Voordat ik een template engine ging installeren heb ik eerst onderzocht wat een 
 
 ## Wat is een template engine?  
 
-Een template engine is eigenlijk een soort hulpmiddel met het schrijven voor bijvoorbeeld HTML je kan met een template engine variables maken voor HTML en heb je shortcuts voor code. Als je de template engine heb geheerst is het veel simpel of HTML te maken en later te manipuleren. 
+Een template engine is eigenlijk een soort hulpmiddel met het schrijven voor HTML je kan met een template engine variables maken. Als je de template engine heb beheerst is het veel simpeler om HTML te schrijven en later te manipuleren. 
 
 ## Onderzoek
 
@@ -20,7 +20,7 @@ De twijfel was na het onderzoek nog tussen **Pug** of **EJS**.
  
 **pros:**
 - Minder code 
-- Makkeljke syntax (er verdwijnt vooral syntax)
+- Makkelijke syntax (er verdwijnt vooral syntax)
 - Snel te leren
 
 **cons:**
@@ -42,7 +42,7 @@ De twijfel was na het onderzoek nog tussen **Pug** of **EJS**.
 
 Voor dit project neig ik te kiezen voor: EJS
 
-De grootste reden hiervoor is omdat, ik een filter feature gaat maken waar het voor kan komen dat ik lange lists moet maken met opties om uit de kiezen nu heb ik een beetje onderzoek gedaan en gezien dat je lists heel klein kan coderen via EJS.
+De grootste reden hiervoor is omdat, ik een filter feature ga maken waar het voor kan komen dat ik lange lijsten moet maken met opties om uit te kiezen nu heb ik een beetje onderzoek gedaan en gezien dat je lijsten heel klein kan coderen via EJS.
 
 De rede dat ik twijfel is omdat je met pug weer hele herkenbare code heb en het er naar mijn mening niet heel moeilijk uitziet.  
 
