@@ -12,16 +12,35 @@ Met een linter kan je dus bugs, onnodige code en slordigheid voorkomen in je jav
 Voordat ik eslint had gebruikt dacht ik al dat mijn code niet veel zal veranderen omdat ik het er prima uit vond zien maar het bleek dus dat me code veel slordigheid had en die is er nu volledig uit en dat is super fijn.  
 
 **Example:**
+Na het gebruik van eslint was ik best verbaast dat er nog zoveel "errors" waren en slordigheden maar na het gebruik van eslint zag het er goed uit! 
+
+![ESlint After](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/eslintAfter.png)
 
 ### Commands: 
 
-Install ESlint: `npm install eslint --save-dev`
+Install ESlint:
 
-Configuration file: `npx eslint --init`
+``` 
+npm install eslint --save-dev
+```
 
-Run ESlint: `npx eslint yourfile.js`
+Configuration file: 
 
-Fix file: `npx eslint yourfile.js --fix` 
+```
+npx eslint --init
+```
+
+Run ESlint: 
+
+```
+npx eslint yourfile.js
+```
+
+Fix yourfile:
+ 
+```
+npx eslint yourfile.js --fix
+``` 
 
 ## Formatters
 ### What are formatters? 
@@ -34,18 +53,33 @@ Onderzochte formatter:
 Na het toepassen van Prettier ben ik eigenlijk merendeels tevreden me CSS ziet er erg verzorgd uit en ook me HTML is prima verwerkt. Waar ik niet veel verschil in zie is me Javascript maar dat komt denk ik omdat ik de eslint daar al op losgelaten had. 
 
 **Example:** 
+Na dat ik prettier had gebruikt zag me code er als volgt uit. Super netjes dus!
+
+![Prettier After](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/prettierAfter.png)
 
 
 ### Prettier.io 
 Prettier werkt voor meerdere front-end talen (HTML, CSS & JavaScript) maar ook een aantal back-end talen. 
 
-Install prettier: `npm install --save-dev --save-exact prettier`
+Install prettier: 
 
-Create a prettier json file: .**prettierrc.json**
+```
+`npm install --save-dev --save-exact prettier`
+```
 
-Create a prettier ignore file: **.prettierignore**
+Create a prettier json file:
 
-Make everything prettier!: `npx prettier --write`
+`.**prettierrc.json**`
+
+Create a prettier ignore file: 
+
+`**.prettierignore**`
+
+Make everything prettier!: 
+
+```
+npx prettier --write
+```
 
 ## Conclusie
 
