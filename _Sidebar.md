@@ -23,7 +23,7 @@
 - [Jobstories, Requirements, Concept & Wireframes](https://github.com/TristanVarewijck/Block-Tech/wiki/Jobstories,-Requirements,-Concept-&-Wireframes)
 - [Jobstories & Requirements](https://github.com/TristanVarewijck/Block-Tech/wiki/Jobstories-&-Requirements)
 - [Inspiration & Benchmarketing](https://github.com/TristanVarewijck/Block-Tech/wiki/Inspiration-&-Benchmarketing)
-- [Concept and Wireframes](https://github.com/TristanVarewijck/Block-Tech/wiki/Concept-and-Wireframes)
+- [Concept & Wireframes](https://github.com/TristanVarewijck/Block-Tech/wiki/Concept-and-Wireframes)
 - [Process](https://github.com/TristanVarewijck/Block-Tech/wiki/Process)
 
 ## Front-end stuff :high_brightness: 
