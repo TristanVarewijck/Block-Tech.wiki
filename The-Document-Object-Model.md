@@ -8,11 +8,15 @@ The same goes for the DOM the body has sections in these sections are children w
 ### Tree 
 DOM nodes contain a wealth of links to other nearby nodes, in theory you could move anywhere in the tree only using parent and child links but javascript also offers firstChild and lastChild wich selects the firstChild and lastChild elements. Navigating these links among parents, children, and siblings is often useful But if we want to find a specific node in the document, reaching it by starting at document.body and following a fixed path of properties is a bad idea if we for example want the first 'a' tag in the dom we could say: 
 
-`let link = document.body.getElementsByTagName("a")[0];`
+```
+let link = document.body.getElementsByTagName("a")[0];
+```
 
 But if want to select a element by ID we can do this: 
 
-`let link = document.body.getElementByID("important-link"); 
+```
+let link = document.body.getElementByID("important-link"); 
+```
 
 A similar method is `document.body.getElementByClassName("className");`
 
