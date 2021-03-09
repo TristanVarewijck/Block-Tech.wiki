@@ -22,6 +22,6 @@ Photo source: [UI Design 1](https://nl.pinterest.com/mntaylor0063/filter/) | Dri
 
 Wat ik erg goed vindt is dat dit filtersysteem niet een aparte pagina is maar over de home pagina heen glijd. Dus je word niet helemaal omgeleid naar een aparte pagina waar je kan filteren maar je blijft als het ware op de zelfde pagina maar dan zijn de resultaten veranderd op basis van de filters. 
  
-![UI idea 2](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/UI-idea.2.benchmark.jpg) Dribbble, Mahima Majahan
+![UI idea 2](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/UI-idea.2.benchmark.jpg)
 
-Photo source: [UI Design 2](https://dribbble.com/shots/5820435-Dating-App-Concept-Design-V2)
+Photo source: [UI Design 2](https://dribbble.com/shots/5820435-Dating-App-Concept-Design-V2) Dribbble, Mahima Majahan
