@@ -1,20 +1,28 @@
 ## Data Sets
 Instead of putting a long 'string' with data JavaScript provides a data type specifically for storing sequences of values called an **array**. 
 
-Example: <br> 
+**Example:** <br> 
 let groupMembers = ['John', 'Lisa', 'Juan', 'Bella']; 
 
 A group of values in an array. We can call individual items in the array by doing this: 
-> groupMembers[2] = 'Juan' 
+
+```
+> groupMembers[2] = 'Juan'
+``` 
 
 An array works just like a normal string with indexes, but what if we want the second letter in Bella's name..? We can do this:
+
+```
 > groupMembers[3][1] = 'e' 
+```
 
 ## Properties
 Properties can give additional value. 
 
+```
 let myName = 'Tristan'; 
 > myName.length = 7; 
+```
 
 The .length property give your the numbers of characters in a string. 
 Almost every value in JavaScript can have properties the exceptions are **null** and **undefined**. 
@@ -25,11 +33,13 @@ Some properties only work with the dot notation or are just easier to write like
 ## Methods
 Properties that contain value's are generally called methods / .length doesn't contain a value because it works only 1 way. This example will show you how a method works to manipulatie array's: 
 
+```
 let groupMembers = ['John', 'Lisa', 'Juan', 'Bella']; 
 > groupMembers.push('Tristan'); 
 
 > groupMembers <br>
  _['John', 'Lisa', 'Juan', 'Bella', 'Tristan']_
+```
 
 With the .push method i can add a value at the end of an array by giving this method a value: .push('Tristan'); 
 
@@ -39,6 +49,7 @@ With objects we can give more values to a variable by grouping objects and savin
 
 Example: <br> 
 
+```
 > let france = {
 president: 'Emmanuel Macron',  
 population: 66990000,
@@ -46,25 +57,32 @@ capital: 'Paris',
 famousCitys: ['Paris', 'Nice', 'Marseille', 'Bordeaux'],
 countryCode: 33, 
 };
+```
 
 By making this object we actually created a profile of France. but what if i want to acces the value 'Bordeaux' in this object how can we do this? 
 
-> france[famousCitys][3]; = 'Bordeaux' 
+```
+> france[famousCitys][3]; = 'Bordeaux'
+```  
 
 ## Strings and their Properties
 _"Values of type string, number, and Boolean are not objects, and though the language doesn’t complain if you try to set new properties on them, it doesn’t actually store those properties. As mentioned earlier, such values are immutable and cannot be changed."_
 
 For example: <br> 
 
+```
 let myName = 'Tristan'; 
 myName.age = 21; 
 
-> console.log(myName.age); = undefined 
+> console.log(myName.age); // undefined 
+```
 
 Every string value has a number of methods. Some very useful ones are **slice** and **indexOf**
 
-> console.log('Tristan'.indexOf('s')); = 3 <br> 
-> console.log('Tristan'.slice(3, 7)); = stan 
+```
+> console.log('Tristan'.indexOf('s')); // 3 <br> 
+> console.log('Tristan'.slice(3, 7)); // stan
+``` 
 
 ## json
 
