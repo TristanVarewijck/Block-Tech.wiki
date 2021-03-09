@@ -17,6 +17,7 @@
 - [Progressive Enhancement](https://github.com/TristanVarewijck/Block-Tech/wiki/Progressive-Enhancement-findings)
 - [Linters & Formatters](https://github.com/TristanVarewijck/Block-Tech/wiki/Linters-&-Formatters)
 - [Clean code JavaScript](https://github.com/TristanVarewijck/Block-Tech/wiki/Clean-Code-JavaScript)
+- [req & res](https://github.com/TristanVarewijck/Block-Tech/wiki/req-&-res)
 
 ## Concept :art:
 - [Jobstories, Requirements, Concept & Wireframes](https://github.com/TristanVarewijck/Block-Tech/wiki/Jobstories,-Requirements,-Concept-&-Wireframes)
