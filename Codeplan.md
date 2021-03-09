@@ -15,4 +15,8 @@ Nu de HTML gerealiseerd is zal ik zorgen dat de app er goed uit komt te zien dit
 ![filter](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/design-filter.png)
 
 ## JS 
-- Filter 
+Voor de front-end Javascript heb ik eigenlijk niet veel nodig. Ik wil in ieder geval ervoor zorgen dat mijn filter zich over de pagina kan heen bewegen. Ik wil dit doen op de zelfde manier als hoe je een mobile menu tevoorschijn haalt. 
+
+*update
+
+![javascript for filter](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/Schermafbeelding%202021-03-09%20om%2016.50.29.png)
