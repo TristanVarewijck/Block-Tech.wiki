@@ -13,5 +13,5 @@ Het ontwerp en rode draad van hoe de app er uit komt te zien.
 ## End result - (in browser)
 Dit is het eindresultaat van de feature. 
 
-<img src="" alt="home" width="350"/>
-<img src="" alt="filter" width="350"/>
+<img src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/eindresultaat-home.png" alt="home" width="350"/>
+<img src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/eindresultaat-filter.png" alt="filter" width="350"/>
