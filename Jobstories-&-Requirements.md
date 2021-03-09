@@ -29,3 +29,5 @@ Mijn uiteindelijke filter systeem moet uiteraard kunnen filteren op verschillend
 - Attendence 
 
 Daarnaast moet dit filter systeem dus alle matchende data naar voren brengen die worden opgezocht doormiddel van het versturen van het 'filter form" 
+
+- [Replacing The User Story With The Job Story - Jobs to be Done](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27) | Klement, A (2018)
