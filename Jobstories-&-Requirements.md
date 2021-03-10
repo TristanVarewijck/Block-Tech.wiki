@@ -28,13 +28,19 @@ Ik heb gekozen om verder te gaan met de Jobstory _**"Filtering"**_ als rede hier
 
 ## Requirements List. 
 
-Mijn uiteindelijke filter systeem moet uiteraard kunnen filteren op verschillende criteria. De criteria waar dit systeem op kan filteren zijn:  
-- Distance 
-- Activities 
-- Duration 
-- Attendence 
+- **Simpele UI/UX:** Een simpel en duidelijk UI/UX is belangrijk, omdat je het de gebruiker zeker niet moeilijker wilt maken, maar juist makkelijker. 
+- **Less is more:** Overspoel de gebruiker niet met overbodige informatie dit kan verwarrend worden. 
+- **Clean design:** Een mooi een modern design draagt bij aan de gebruik-vriendelijkheid. 
 
-Daarnaast moet dit filter systeem dus alle matchende data naar voren brengen die worden opgezocht doormiddel van het versturen van het 'filter form" 
+### **Feature** 
+ 
+Om de juiste resultaten op te leveren moet de feature beschikken over de volgende criteria: 
+
+- **Activities:** Om groepen te tonen die activiteiten doen die jij leuk vindt. 
+- **Distance:** Om de maximale reistijd te kunnen bepalen tussen jouw en een groep. 
+- **Duration:** Om de kunnen bepalen hoe jij maximaal aan een groep mee wilt doen.  
+- **Attendence:** Om groepen te tonen met een maximaal aantal mensen. 
+ 
 
 - [Replacing The User Story With The Job Story - Jobs to be Done](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27) | Klement, A (2018)
 - [Requirements List](https://www.cmdmethods.nl/cards/stepping-stones/requirement-list) | CMD Methodspack
