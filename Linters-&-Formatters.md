@@ -8,6 +8,10 @@ _Linting is the automated checking of your source code for programmatic and styl
 
 Met een linter kan je dus bugs, onnodige code en slordigheid voorkomen in je javascript code. Na mijn onderzoek ben ik erachter gekomen dat ESlint by far de meest gebruikte linter is. Ik heb deze dan ook toegepast in mijn project en ook echt al gebruikt om mijn code op te schonen.
 
+Onderzochte linter: 
+
+- ESlint
+
 ### Experience
 Voordat ik eslint had gebruikt dacht ik al dat mijn code niet veel zal veranderen omdat ik het er prima uit vond zien maar het bleek dus dat me code veel slordigheid had en die is er nu volledig uit en dat is super fijn.  
 
