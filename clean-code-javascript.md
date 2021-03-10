@@ -24,45 +24,44 @@ Doormiddel van Linters kan je onenigheden uit je code verwijderen zoals: spaces,
 
 **Before:**
 
-![Beforelinting](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/lintingBefore.png) <br>
+<img alt="beforeLinting" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/lintingBefore.png" width="500">
  
-
 **After:**
  
-![afterlinting](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/lintingAfter.png) 
+<img alt="afterLinting" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/lintingAfter.png" width="500">
 
 ## Formatting
 Door je code te 'formatten' zorg je er eigenlijk voor dat je code netjes word gemaakt, doordat spaces en ruimte tussen stukken code worden gefixed na het 'formatten' is je code beter geordend en beter leesbaar. 
 
 **Before:**
 
-![noFormat](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/noFormat.png)
+<img alt="afterLinting" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/noFormat.png" width="500">
 
 **After:**
 
-![yesFormat](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/yesFormat.png)
+<img alt="afterLinting" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/yesFormat.png" width="500">
 
 ## Comments
 Om je code goed over te brengen is het belangrijk dat je op tijd inspringt met 'comments'. Comments maken het veel makkelijker om stukken code te begrijpen. Een comment hoeft niet lang te zijn als het maar duidelijk maakt waar het stuk code over gaat en wat het dient. 
 
 **Not to do:** 
 
-![noComment](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/noComment.png)
+<img alt="afterLinting" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/noComment.png" width="600">
 
 **To do:**
 
-![yesComment](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/yesComment.png)
+<img alt="afterLinting" src="hhttps://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/yesComment.png" width="600">
 
 ## Avoid positional markers
 Een aanvulling voor het toevoegen van comments is dat je ze niet gebruikt om secties in je code te maken 1 regel is genoeg om het begrijpbaar te maken. Als je, je code 'clean' houd is het al begrijpbaar je hoeft je comments niet uitgebreid of heel opvallend te maken! 
 
 **Not to do:**
 
-![avoidThis](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/avoidthis.png) 
+<img alt="afterLinting" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/avoidthis.png" width="700"> 
 
 **To do:** 
 
-![doThis](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/dothis.png)
+<img alt="afterLinting" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/dothis.png" width="600">
 
 ## Function names should say what they do
 Aangezien een functie iets in gang zet is het belangrijk om de functie naam dit te laten omschrijven zo krijg je een idee van wat de function doet en is het minder moeilijk te begrijpen. 
@@ -71,11 +70,11 @@ De volgende functie laat een filter scherm verdwijnen.
 
 **Not to do:** 
 
-![nogoodfunctionname](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/nogoodfiltername.png)
+<img alt="afterLinting" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/nogoodfiltername.png" width="600">
 
 **To do:**
 
-![goodfunctionname](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/goodfiltername.png)
+<img alt="afterLinting" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/goodfiltername.png" width="600">
 
 
 ## Resource
