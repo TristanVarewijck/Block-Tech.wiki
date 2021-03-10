@@ -1,4 +1,4 @@
-## what is JavaScript closures? 
+## What is JavaScript closures? 
 _"Closures in JavaScript is a feature where an inner function has acces to outer functions variables"_
 
 **So closures can acces three different scope chains:** 
