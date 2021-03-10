@@ -11,12 +11,11 @@ De namen van je variables zijn heel belangrijk. Het moeten namelijk duidelijke e
 
 **Not to do:** 
 
-![varNietDoen](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/var-nietDoen.png)
+<img alt="varNietDoen" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/var-nietDoen.png" width="600">
 
 **To do:** 
 
-![varDoen](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/var-doen.png)
-
+<img alt="varDoen" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/var-doen.png" width="600">
  
 Jij weet misschien wat `const fB` betekent maar buitenstaanders kunnen dit niet weten. 
 
