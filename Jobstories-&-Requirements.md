@@ -18,9 +18,15 @@ Context: User point of view.
 ### 5. Filtering 
 **Wanneer** ik van plan ben om te gaan zoeken naar een match **wil ik** instellen dat een groep maximaal 20 mensen toelaat, **zodat ik** opzoek kan gaan naar groepen met niet al te veel mensen.
 
-## Requirements List. 
+## Chosen Jobstory
 
-Ik heb gekozen om verder te gaan met de Jobstory _**"Filtering"**_ als rede hiervoor is dat een Filter heel belangrijk is in een app / website en het me dus interessant lijkt hoe je zoiets kan maken (achter de schermen). Mijn eerste keus was eigenlijk inloggen maar ik had als tip mee gekregen om een andere Jobstory te kiezen, omdat inloggen erg lastig kan zijn voor mensen die nog nooit iets met 'back-end' hebben gedaan.  
+### Filtering 
+**Wanneer** ik van plan ben om te gaan zoeken naar een match **wil ik** instellen dat een groep maximaal 20 mensen toelaat, **zodat ik** opzoek kan gaan naar groepen met niet al te veel mensen.
+
+Ik heb gekozen om verder te gaan met de Jobstory _**"Filtering"**_ als rede hiervoor is dat een Filter heel belangrijk is in een app / website en het me dus interessant lijkt hoe je zoiets kan maken (achter de schermen). Mijn eerste keus was eigenlijk inloggen maar ik had als tip mee gekregen om een andere Jobstory te kiezen, omdat inloggen erg lastig kan zijn voor mensen die nog nooit iets met 'back-end' hebben gedaan. 
+
+
+## Requirements List. 
 
 Mijn uiteindelijke filter systeem moet uiteraard kunnen filteren op verschillende criteria. De criteria waar dit systeem op kan filteren zijn:  
 - Distance 
