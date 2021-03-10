@@ -1,5 +1,3 @@
-## Cheat-Sheet for writing clean code
-
 Het maakt de computer niet uit hoe je code is geschreven als het maar werkt. Maar mensen die geïnteresseerd zijn in jouw code, omdat je er samen aan werkt of het is Open Source moeten het ook kunnen lezen. Hier kunnen we voor zorgen door het schrijven van
  
 **'Clean code JavaScript'** 
