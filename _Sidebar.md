@@ -20,7 +20,7 @@
 - [req & res](https://github.com/TristanVarewijck/Block-Tech/wiki/req-&-res)
 
 ## Concept :art:
-- [Inspiration & Benchmarketing](https://github.com/TristanVarewijck/Block-Tech/wiki/Inspiration-&-Benchmarketing)
+- [Moodboard](https://github.com/TristanVarewijck/Block-Tech/wiki/Moodboard)
 - [Jobstories & Requirements](https://github.com/TristanVarewijck/Block-Tech/wiki/Jobstories-&-Requirements)
 - [Concept & Wireframes](https://github.com/TristanVarewijck/Block-Tech/wiki/Concept-and-Wireframes)
 - [Process](https://github.com/TristanVarewijck/Block-Tech/wiki/Process)
