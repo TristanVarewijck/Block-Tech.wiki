@@ -1,11 +1,7 @@
 ## Inspiration
 Voorbeelden van 'simpele' filter systemen om inspiratie op te doen: 
 
-### 1. 
-
-
-
-### 2. Tinder.
+### 1. Tinder.
 
 Wat ik goed vind aan het filter-systeem van Tinder is dat het heel simpel is en makkelijk te gebruiken. Ook hebben ze enkel het benodigde in het filter systeem opgenomen.  
  
