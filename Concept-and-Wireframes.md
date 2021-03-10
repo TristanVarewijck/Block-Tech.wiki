@@ -1,11 +1,27 @@
+## Probleem
+Veel mensen zijn in deze tijd alleen en zijn minder vaak omringt met hun contacten, ook zijn de sportscholen dicht en kunnen we niet lekker naar de sportschool om ons ei in kwijt te kunnen. De behoefte word daarom alsmaar groter om nieuwe contacten te leggen of de kans om weer lekker in beweging komen.  
+
 ## Concept - 'ActiveTogether'
-Mijn concept is een app waarmee je nieuwe mensen uit de buurt kan ontmoeten door samen een activiteit te doen. De activiteiten zijn gratis en kan je doen op ieder moment denk aan: fietsen, wandelen, hardlopen etc. Het is de bedoeling dat gebruikers kunnen instellen waar ze wonen, welke activiteit ze prefereren die in de app staan en hoelang ze dit willen doen. Gebruikers kunnen op deze punten filteren om zo een geschikte match te zoeken. Wanneer een gebruiker een groep heeft gevonden dan kan hij / zij een berichtje zich inschrijven of een bericht sturen naar de groep-maker om wat meer vragen te stellen. Als je, je niet in de app bevindt dat kan de gebruiker push-meldingen ontvangen wanneer hij <br> / Op de app kan je een groep maken of een groep zoeken om mee te doen met deze activiteiten. De groepen worden voorgesteld op basis van filters / 
+Het concept is een app waarmee je nieuwe mensen uit de buurt kan ontmoeten door samen een activiteit te doen. De activiteiten zijn gratis en kan je doen op ieder moment denk aan: fietsen, wandelen, hardlopen etc. Het is de bedoeling dat gebruikers kunnen instellen waar ze wonen, welke activiteit ze prefereren die in de app staan en hoelang ze dit willen doen. Gebruikers kunnen op deze punten filteren om zo een geschikte match te zoeken. Wanneer een gebruiker een groep heeft gevonden dan kan hij / zij zich inschrijven of een bericht sturen naar de groep-maker om wat meer vragen te stellen. Als je, je niet in de app bevindt dat kan de gebruiker push-meldingen ontvangen wanneer diegene even niet op de app zit. Op de app kan je een groep maken of een groep zoeken om mee te doen met deze activiteiten. De groepen worden voorgesteld op basis van filters. 
 
-## Wireframes
+## Filter-Feature
 
-Voor dit project zal ik dus een filter-systeem maken. Ik heb dit al Hi-Fi uitgewerkt van hoe ik ongeveer wil dat het eruit komt te zien natuurlijk kan dit in het uiteindelijke resultaat afwijken maar dit is wel de rode draad die ik wil aanhouden. 
+Om een leuke ervaring te hebben is belangrijk om een leuke groep te zoeken. Wat wil je doen?, met hoeveel mensen? en hoelang wil je dit doen? 
+Om een juiste groep te vinden kan je filteren met de filter-feature op de ActiveTogether app. 
 
-![homescreen ui](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/design-homepage.png)
-![filter ui](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/design-filter.png) 
+Mensen kunnen op verschillende manieren filteren: 
 
-De gebruiker kan dus door op de filter knop te drukken een uitklapbare filter tevoorschijn halen die over de pagina heen gaat in deze pagina kan de gebruiker dan dus filteren en vervolgens de filter pagina weer sluiten en dan krijgt hij/zij alleen nog resultaten te zien die aansluiten op de door de gebruiker gekozen criteria. 
+**Activiteiten:** Wanneer je met een groep wil mee doen is het belangrijk om te zien wat je eigenlijk gaat doen doormiddel van het filteren op activiteiten kan je alleen de groepen naar voren halen die voor jow leuk zijn. 
+ 
+**Reisafstand:** Door te filteren op reisafstand kan je groepen filteren die dichter bij jouw locatie zijn. 
+
+**Tijdsduur:** Misschien heb je geen zin om 4 uur te gaan wandelen daarom is het handig om in te kunnen stellen om alleen groepen te zien die bijvoorbeeld 1 uur een activiteit willen gaan doen. 
+
+**Aantal mensen:** In deze tijd is contact maken leuk maar wil je dan perse met 40 mensen gaan joggen. Door te filteren op aantal mensen kan je ook instellen dat je alleen groepen wilt zien met maximaal 10 personen. 
+
+
+## Visuals 
+
+<img alt="homescreen ui" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/eindresultaat-home.png" width="350">
+<img alt="homescreen ui" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/eindresultaat-filter.png" width="350">
+
