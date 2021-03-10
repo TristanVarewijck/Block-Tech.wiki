@@ -61,7 +61,7 @@ Na dat ik prettier had gebruikt zag me code er als volgt uit. Super netjes dus!
 
 <img alt="Prettier After" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/prettierAfter.png" width="550">
 
-### Prettier.io 
+### Commands 
 Prettier werkt voor meerdere front-end talen (HTML, CSS & JavaScript) maar ook een aantal back-end talen. 
 
 Install prettier: 
