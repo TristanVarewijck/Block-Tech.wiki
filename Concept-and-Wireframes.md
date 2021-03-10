@@ -21,6 +21,6 @@ Mensen kunnen op verschillende citeria filteren:
 
 ## Visuals 
 
-<img alt="homescreen ui" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/eindresultaat-home.png" width="350">
-<img alt="homescreen ui" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/eindresultaat-filter.png" width="350">
+<img alt="homescreen ui" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/eindresultaat-home.png" width="300">
+<img alt="homescreen ui" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/eindresultaat-filter.png" width="300">
 
