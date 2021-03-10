@@ -42,5 +42,5 @@ Om de juiste resultaten op te leveren moet de feature beschikken over de volgend
 - **Attendence:** Om groepen te tonen met een maximaal aantal mensen. 
  
 
-- [Replacing The User Story With The Job Story - Jobs to be Done](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27) | Klement, A (2018)
-- [Requirements List](https://www.cmdmethods.nl/cards/stepping-stones/requirement-list) | CMD Methodspack
+[Replacing The User Story With The Job Story - Jobs to be Done](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27) | Klement, A (2018) <br>
+[Requirements List](https://www.cmdmethods.nl/cards/stepping-stones/requirement-list) | CMD Methodspack
