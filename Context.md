@@ -1,5 +1,3 @@
-# Context
-
 ## What is Javascript context?
  
 _"Context is related to objects. It refers to the object to which a function belongs. When you use the JavaScript “this” keyword, it refers to the object to which function belongs"_ 
