@@ -50,7 +50,7 @@ Om je code goed over te brengen is het belangrijk dat je op tijd inspringt met '
 
 **To do:**
 
-<img alt="afterLinting" src="hhttps://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/yesComment.png" width="600">
+<img alt="afterLinting" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/yesComment.png" width="600">
 
 ## Avoid positional markers
 Een aanvulling voor het toevoegen van comments is dat je ze niet gebruikt om secties in je code te maken 1 regel is genoeg om het begrijpbaar te maken. Als je, je code 'clean' houd is het al begrijpbaar je hoeft je comments niet uitgebreid of heel opvallend te maken! 
