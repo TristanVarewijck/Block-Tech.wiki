@@ -14,7 +14,7 @@ Voordat ik eslint had gebruikt dacht ik al dat mijn code niet veel zal verandere
 **Example:**
 Na het gebruik van eslint was ik best verbaast dat er nog zoveel "errors" waren en slordigheden maar na het gebruik van eslint zag het er goed uit! 
 
-![ESlint After](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/eslintAfter.png)
+<img alt="ESlint After" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/eslintAfter.png" width="550">
 
 ### Commands: 
 
@@ -55,8 +55,7 @@ Na het toepassen van Prettier ben ik eigenlijk merendeels tevreden me CSS ziet e
 **Example:** 
 Na dat ik prettier had gebruikt zag me code er als volgt uit. Super netjes dus!
 
-![Prettier After](https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/prettierAfter.png)
-
+<img alt="Prettier After" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/prettierAfter.png" width="550">
 
 ### Prettier.io 
 Prettier werkt voor meerdere front-end talen (HTML, CSS & JavaScript) maar ook een aantal back-end talen. 
