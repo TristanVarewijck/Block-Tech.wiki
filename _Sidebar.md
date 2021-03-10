@@ -12,10 +12,10 @@
 - [Template engines](https://github.com/TristanVarewijck/Block-Tech/wiki/week-2-back-end-template-engines)
 - [Git strategy](https://github.com/TristanVarewijck/Block-Tech/wiki/Git-Strategie---back-end-week-2)
 - [The world of development tooling](https://github.com/TristanVarewijck/Block-Tech/wiki/The-world-of-development-tooling)
+- [Linters & Formatters](https://github.com/TristanVarewijck/Block-Tech/wiki/Linters-&-Formatters)
 
 ## Research :book:
 - [Progressive Enhancement](https://github.com/TristanVarewijck/Block-Tech/wiki/Progressive-Enhancement-findings)
-- [Linters & Formatters](https://github.com/TristanVarewijck/Block-Tech/wiki/Linters-&-Formatters)
 - [Clean Code JavaScript concepts](https://github.com/TristanVarewijck/Block-Tech/wiki/Clean-Code-JavaScript-concepts)
 - [req & res](https://github.com/TristanVarewijck/Block-Tech/wiki/req-&-res)
 
