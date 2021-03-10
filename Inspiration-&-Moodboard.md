@@ -6,6 +6,7 @@ Voorbeelden van 'simpele' filter systemen (om inspiratie op te doen):
 Wat ik goed vind aan het filter-systeem van Tinder is dat het heel simpel is en makkelijk te gebruiken. Ook hebben ze enkel het benodigde in het filter systeem opgenomen.  
  
 <img alt="Tinder benchmark" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/Tinder-benchmark.jpg" width="300">
+<img alt="Tinder benchmark homescreen" src="https://github.com/TristanVarewijck/Block-Tech/blob/master/images/wiki/Tinder-interface.jpeg" width="600">
 
 Photo source: [Tinde filter-system](https://img.gadgethacks.com/img/96/09/63624497223640/0/reorder-profiles-reset-matches-tinder.w1456.jpg) | Nick Epson (2018)
 
