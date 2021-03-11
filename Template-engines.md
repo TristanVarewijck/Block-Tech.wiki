@@ -43,8 +43,8 @@ Het leek mij een handig om een overzicht te maken van de voordelen en nadelen va
 ## Conclusie 
 
 Voor dit project neig ik te kiezen voor: EJS
-De grootste reden hiervoor is omdat, ik een filter feature ga maken waar het voor kan komen dat ik lange lijsten moet maken met opties om uit te kiezen nu heb ik een beetje onderzoek gedaan en gezien dat je lijsten heel klein kan coderen via EJS.
-De rede dat ik twijfel is omdat je met pug weer hele herkenbare code heb en het er naar mijn mening niet heel moeilijk uitziet.  
+De grootste reden hiervoor is dat ik een filter feature ga maken waar het voor kan komen dat ik lange lijsten moet maken met opties om uit te kiezen nu heb ik een beetje onderzoek gedaan en gezien dat je lijsten heel klein kan coderen via EJS.
+De rede dat ik twijfel is, omdat je met pug weer hele herkenbare code heb en het er naar mijn mening niet heel moeilijk uitziet.  
 In de les zal ik nog de mening vragen van de docent of dit wel echt de meest correcte keuze is. 
 
 ## Resources
