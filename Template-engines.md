@@ -1,5 +1,3 @@
-# Template engines 
-
 Voordat ik een template engine ging installeren heb ik eerst onderzocht wat een template engine eigenlijk is en heb ik onderzoek gedaan naar meerdere template engines. Degene die ik heb gekozen heb ik verder uitgelicht.
 
 ## Wat is een template engine?  
