@@ -4,19 +4,21 @@ Voordat ik een template engine ging installeren heb ik eerst onderzocht wat een 
 
 ## Wat is een template engine?  
 
-Een template engine is eigenlijk een soort hulpmiddel met het schrijven voor HTML je kan met een template engine variables maken. Als je de template engine heb beheerst is het veel simpeler om HTML te schrijven en later te manipuleren. 
+Een template engine is een hulpmiddel voor het schrijven van HTML. Je kan met een template engine variables maken, als je de template engine heb beheerst is het veel simpeler om HTML te schrijven en later te manipuleren. 
 
 ## Onderzoek
 
 De **template engines** die ik heb onderzocht zijn: 
-- Handlebars 
-- Pug
-- EJS
-- Mustache 
+- [Handlebars](https://handlebarsjs.com/) 
+- [Pug](https://pugjs.org/api/getting-started.html)
+- [EJS](https://ejs.co/)
+- [Mustache](https://mustache.github.io/) 
 
-De twijfel was na het onderzoek nog tussen **Pug** of **EJS**. 
+### Summarize
+Nadat ik een kijkje had genomen naar de verschillende templates ben ik van mening dat Mustache nogal verouderd is ik vond de docs ook niet echt duidelijk en heb daarom besloten om daar niet meer moeite in te steken. Handlebars leek me erg interressant omdat het gewoon lijkt op normale HTML maar zo deed EJS dat dus heb ik toch besloten om verder naar EJS te kijken dan naar handlebars en als laatst heb ik een kijkje genomen naar pug de syntax is hier erg anders maar het viel mij juist op dat je juist minder syntax schrijft en daarom heb ik ook verder gekeken naar pug. 
 
-## Pug
+## pros & cons
+**Pug:**
  
 **pros:**
 - Minder code 
