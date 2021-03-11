@@ -15,9 +15,11 @@ De **template engines** die ik heb onderzocht zijn:
 - [Mustache](https://mustache.github.io/) 
 
 ### Summarize
-Nadat ik een kijkje had genomen naar de verschillende templates ben ik van mening dat Mustache nogal verouderd is ik vond de docs ook niet echt duidelijk en heb daarom besloten om daar niet meer moeite in te steken. Handlebars leek me erg interressant omdat het gewoon lijkt op normale HTML maar zo deed EJS dat dus heb ik toch besloten om verder naar EJS te kijken dan naar handlebars en als laatst heb ik een kijkje genomen naar pug de syntax is hier erg anders maar het viel mij juist op dat je juist minder syntax schrijft en daarom heb ik ook verder gekeken naar pug. 
+Nadat ik een kijkje had genomen naar de verschillende templates ben ik van mening dat Mustache nogal verouderd is, ik vond de docs ook niet echt duidelijk en heb daarom besloten om daar niet meer moeite in te steken. Handlebars leek me erg interessant omdat het gewoon lijkt op normale HTML maar zo deed EJS dus heb ik toch besloten om verder naar EJS te kijken inplaats van naar handlebars en als laatst heb ik een kijkje genomen naar pug. De syntax is hier erg anders maar het viel mij juist op dat je juist minder syntax schrijft en daarom heb ik ook verder gekeken naar pug. 
 
 ## pros & cons
+Het leek mij een handig om een overzicht te maken van de voordelen en nadelen van een template en daarna te beslissen welke template ik kies. 
+
 **Pug:**
  
 **pros:**
@@ -43,11 +45,8 @@ Nadat ik een kijkje had genomen naar de verschillende templates ben ik van menin
 ## Conclusie 
 
 Voor dit project neig ik te kiezen voor: EJS
-
 De grootste reden hiervoor is omdat, ik een filter feature ga maken waar het voor kan komen dat ik lange lijsten moet maken met opties om uit te kiezen nu heb ik een beetje onderzoek gedaan en gezien dat je lijsten heel klein kan coderen via EJS.
-
 De rede dat ik twijfel is omdat je met pug weer hele herkenbare code heb en het er naar mijn mening niet heel moeilijk uitziet.  
-
 In de les zal ik nog de mening vragen van de docent of dit wel echt de meest correcte keuze is. 
 
 ## Resources
